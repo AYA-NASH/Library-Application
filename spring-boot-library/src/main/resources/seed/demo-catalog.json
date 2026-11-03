@@ -1,0 +1,1138 @@
+{
+  "generatedAt": "2026-11-03T06:57:50.886Z",
+  "categories": [
+    "Algorithms",
+    "Cryptography",
+    "Databases",
+    "Detective",
+    "Docker",
+    "History",
+    "Java",
+    "JavaScript",
+    "Machine Learning",
+    "Python",
+    "Science Fiction"
+  ],
+  "books": [
+    {
+      "title": "Eloquent Java Script, 2nd Ed.",
+      "author": "Marijn Haverbeke",
+      "description": "JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale applications. Eloquent JavaScript, 2nd Edition dives deep into the JavaScript language to show you how to write beautiful, effective code. Author Marijn Haverbeke immerses you in example code from the start, while exercises and full-chapter projects give you hands-on experience with writing your own programs. As you build projects such as an artificial life simulation, a simple programming language, and a paint program, you’ll learn: The essential elements of programming, including syntax, control, and data How to organize and clarify your code with object-oriented and functional programming techniques How to script the browser and make basic web applications How to use the DOM effectively to interact with browsers How to harness Node.js to build servers and utilities This edition is thoroughly revised and modernized to reflect the current state of Java­Script and web browsers, with brand-new material, such as a chapter on code performance in Java­Script, and expanded coverage of recursion and closures. All source code is available online in an inter­active sandbox, where you can edit the code, run it, and see its output instantly. Isn’t it time you became fluent in the language of the Web? There is an online version and sandbox . A paper version of Eloquent JavaScript, including a bonus chapter, is available from No Starch Press . They also sell a \"more polished\" ebook version. Archived by Unglue.it",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688590/library-books-covers/EloquentJavaScript2ndEd.jpg",
+      "imagePublicId": "library-books-covers/EloquentJavaScript2ndEd",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688590/library-books/EloquentJavaScript2ndEd.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/EloquentJavaScript2ndEd.pdf",
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "Java Notes for Professionals",
+      "author": "Stack Overflow",
+      "description": "The Java® Notes for Professionals book is compiled from Stack Overflow Documentation , the content is written by the beautiful people at Stack Overflow. Text content is released under Creative Commons BY-SA. See credits at the end of this book whom contributed to the various chapters. Images may be copyright of their respective owners unless otherwise specified. Book created for educational purposes and is not affiliated with Java group(s), company(s) nor Stack Overflow. All trademarks belong to their respective company owners.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688602/library-books-covers/2018JavaNotesForProfessionals.jpg",
+      "imagePublicId": "library-books-covers/2018JavaNotesForProfessionals",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688601/library-books/2018JavaNotesForProfessionals.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/2018JavaNotesForProfessionals.pdf",
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "Programming : introduction to programming using Java",
+      "author": "Eck, David J., 1953-",
+      "description": "Introduction to Programming Using JAVA. 700 pages. The first programming course at Hobart and William Smith Colleges covers the Java programming language. Since 1996, the textbook for the course has been this Java textbook that was written for the course. The current version 2009 is Introduction to Programming Using Java, Version 6.0. It requires Java 5.0 or higher. It is an introduction to programming and also an introduction to Java directed towards people who do not have any background in programming, although it might also be useful for experienced programmers who want to learn something about Java. It is certainly not meant to provide complete coverage of the Java language. ABOUT THE AUTHOR: David J. Eck, Ph.D. in Mathematics (Brandeis University, 1980) is working as a teacher and instructor at the Department of Mathematics and Computer Science of the Hobart and William Smith Colleges.",
+      "copies": 7,
+      "copiesAvailable": 7,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688633/library-books-covers/javanotes6.jpg",
+      "imagePublicId": "library-books-covers/javanotes6",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688632/library-books/javanotes6.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/javanotes6.pdf",
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "TypeScript Deep Dive",
+      "author": "Basarat Ali Syed",
+      "description": "The definitive guide to TypeScript. Dive into all the details that a JavaScript developer needs to know to be a great TypeScript developer. Read Online at Gitbooks . Archived by Unglue.it",
+      "copies": null,
+      "copiesAvailable": null,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688647/library-books-covers/typescript.jpg",
+      "imagePublicId": "library-books-covers/typescript",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688647/library-books/typescript.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/typescript.pdf",
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "JavaScript Notes for Professionals",
+      "author": "Stack Overflow",
+      "description": "The JavaScript Notes for Professionals book is compiled from Stack Overflow Documentation , the content is written by the beautiful people at Stack Overflow. Text content is released under Creative Commons BY-SA. See credits at the end of this book whom contributed to the various chapters. Images may be copyright of their respective owners unless otherwise specified. Book created for educational purposes and is not affiliated with JavaScript group(s), company(s) nor Stack Overflow. All trademarks belong to their respective company owners.",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688655/library-books-covers/2018JavascriptNotesForProfessionals.jpg",
+      "imagePublicId": "library-books-covers/2018JavascriptNotesForProfessionals",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688655/library-books/2018JavascriptNotesForProfessionals.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/2018JavascriptNotesForProfessionals.pdf",
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Learn Programming: Your Guided Tour Through the Programming Jungle",
+      "author": "Antti Salonen",
+      "description": "This book is aimed at readers who are interested in software development but have very little to no prior experience. The book doesn’t have any new information compared to what you can find online or in other books; it has two purposes: It includes what I think is important for software development from a large variety of topics, saving the reader from the dilemma “what should I learn” It collates relevant information from lots of sources in one book, saving the reader from going through several separate web sites and books It aims to contain an overview of almost everything that I think is important for software developers. It doesn’t contain everything; but it should contain enough for the reader to understand software development, and to be able to read about and understand any topic in further detail as needed. The book focuses on teaching the core principles around software development. It uses several technologies to this goal (e.g. C, Python, JavaScript, HTML, etc.) but is not a book about the technologies themselves. The reader will learn the basics (or in some cases more) of various technologies along the way, but the focus is on building a foundation for software development.",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688675/library-books-covers/2018LearnProgramming.jpg",
+      "imagePublicId": "library-books-covers/2018LearnProgramming",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688675/library-books/2018LearnProgramming.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/2018LearnProgramming.pdf",
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Functional Programming In Python",
+      "author": "David Mertz",
+      "description": "Python is not a functional programming language, but it is a multi-paradigm language that makes functional programming easy to perform, and easy to mix with other programming styles. In this paper, David Mertz, a director of Python Software Foundation, examines the functional aspects of the language and points out which options work well and which ones you should generally decline. Mertz describes ways to avoid Python’s imperative-style flow control, the nuances of callable functions, how to work lazily with iterators, and the use of higher-order functions. He also lists several third-party Python libraries useful for functional programming. Topics include: Using encapsulation and other means to describe \"what\" a data collection consists of, rather than \"how\" to construct a data collection Creating callables with named functions, lambdas, closures, methods of classes, and multiple dispatch Using Python’s iterator protocol to accomplish the same effect as a lazy data structure Creating higher-order functions that take functions as arguments and/or produce a function as a result Archived by Unglue.it",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688690/library-books-covers/functional-programming-python.jpg",
+      "imagePublicId": "library-books-covers/functional-programming-python",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688690/library-books/functional-programming-python.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/functional-programming-python.pdf",
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "Python Notes for Professionals",
+      "author": "Stack Overflow",
+      "description": "The Python Notes for Professionals book is compiled from Stack Overflow Documentation , the content is written by the beautiful people at Stack Overflow. Text content is released under Creative Commons BY-SA. See credits at the end of this book whom contributed to the various chapters. Images may be copyright of their respective owners unless otherwise specified. Book created for educational purposes and is not affiliated with Python group(s), company(s) nor Stack Overflow. All trademarks belong to their respective company owners.",
+      "copies": null,
+      "copiesAvailable": null,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688756/library-books-covers/2018PythonNotesForProfessionals.jpg",
+      "imagePublicId": "library-books-covers/2018PythonNotesForProfessionals",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688756/library-books/2018PythonNotesForProfessionals.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/2018PythonNotesForProfessionals.pdf",
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "Intermediate Python",
+      "author": "Muhammad Yasoob Ullah Khalid",
+      "description": "Python is an amazing language with a strong and friendly community of pro- grammers. However, there is a lack of documentation on what to learn after getting the basics of Python down your throat. Through this book I aim to solve this problem. I would give you bits of information about some interesting topics which you can further explore. The topics which are discussed in this book open up your mind towards some nice corners of Python language. This book is an outcome of my desire to have something like this when I was beginning to learn Python. If you are a beginner, intermediate or even an advanced programmer there is something for you in this book. Read online at Python Tips or get the donation version at Gumroad . Archived by Unglue.it",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688761/library-books-covers/IntermediatePython.jpg",
+      "imagePublicId": "library-books-covers/IntermediatePython",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688761/library-books/IntermediatePython.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/IntermediatePython.pdf",
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "Docker Jumpstart",
+      "author": "Andrew Odewahn",
+      "description": "Docker is a tool for packaging and shipping apps. Based on the idea of a shipping container, it provides a standardized way for developers or system administrators to create lightweight images, or collections of images, for each element of an application, and then easily and quickly deploy the image. Since the image is standardized, it can be uniformly deployed on development or production, leading to a much simpler workflow, faster development time for the dev team, and lower management overhead for the ops team. This guide introduces the key ideas you'll use again and again in Docker, such as images, layers, containers, commits, tags, and so forth. Read online at github.io Archived by Unglue.it",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688774/library-books-covers/docker-jumpstart.jpg",
+      "imagePublicId": "library-books-covers/docker-jumpstart",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688774/library-books/docker-jumpstart.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/docker-jumpstart.pdf",
+      "categories": [
+        "Docker"
+      ]
+    },
+    {
+      "title": "The Dark mAtteR iNvestigator (DARN) tool: getting to know the known unknowns in COI amplicon data",
+      "author": "Zafeiropoulos, Haris",
+      "description": "The Dark mAtteR iNvestigator (DARN) tool: getting to know the known unknowns in COI amplicon data by Zafeiropoulos, Haris.",
+      "copies": 8,
+      "copiesAvailable": 8,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688785/library-books-covers/darkmatterinves5zafe.jpg",
+      "imagePublicId": "library-books-covers/darkmatterinves5zafe",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688784/library-books/darkmatterinves5zafe.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/darkmatterinves5zafe.pdf",
+      "categories": [
+        "Docker"
+      ]
+    },
+    {
+      "title": "A study of interior landscape plants for indoor air pollution abatement",
+      "author": "Wolverton, B. C.",
+      "description": "Previously, preliminary data on the ability of a group of common indoor plants to remove organic chemical from indoor air was presented. The group of plants chosen for this study was determined by joint agreement between NASA and the Associated Landscape Contractors of America. The chemicals chosen for study were benzene, trichloroethylene, and formaldehyde. The results show that plants can play a major role in removal of organic chemicals from indoor air.",
+      "copies": null,
+      "copiesAvailable": null,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688790/library-books-covers/nasa_techdoc_19930072988.jpg",
+      "imagePublicId": "library-books-covers/nasa_techdoc_19930072988",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688789/library-books/nasa_techdoc_19930072988.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/nasa_techdoc_19930072988.pdf",
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+      "author": "Emily M. Bender; Timnit Gebru; Angelina McMillan-Major; Shmargaret Shmitchell",
+      "description": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? ABSTRACT The past 3 years of work in NLP have been characterized by the development and deployment of ever larger language models, es- pecially for English. BERT, its variants, GPT-2/3, and others, most recently Switch-C, have pushed the boundaries of the possible both through architectural innovations and through sheer size. Using these pretrained models and the methodology of fine-tuning them for specific tasks, researchers have extended the state of the art on a wide array of tasks as measured by leaderboards on specific benchmarks for English. In this paper, we take a step back and ask: How big is too big? What are the possible risks associated with this technology and what paths are available for mitigating those risks? We provide recommendations including weighing the environmen- tal and financial costs first, investing resources into curating and carefully documenting datasets rather than ingesting everything on the web, carrying out pre-development exercises evaluating how the planned approach fits into research and development goals and supports stakeholder values, and encouraging research directions beyond ever larger language models. AUTHORS Emily M. Bender University of Washington Seattle, WA, USA Timnit Gebru Black in AI Palo Alto, CA, USA Angelina McMillan-Major University of Washington Seattle, WA, USA Shmargaret Shmitchell The Aether ACM Reference Format: Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmar- garet Shmitchell. 2021. On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? . In Conference on Fairness, Accountability, and Transparency (FAccT ’21), March 3–10, 2021, Virtual Event, Canada. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3442188.3445922",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688808/library-books-covers/stochastic-parrots-3442188.3445922.jpg",
+      "imagePublicId": "library-books-covers/stochastic-parrots-3442188.3445922",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688807/library-books/stochastic-parrots-3442188.3445922.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/stochastic-parrots-3442188.3445922.pdf",
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Machine learning of fault characteristics from rocket engine simulation data",
+      "author": "Ke, Min",
+      "description": "Transformation of data into knowledge through conceptual induction has been the focus of our research described in this paper. We have developed a Machine Learning System (MLS) to analyze the rocket engine simulation data. MLS can provide to its users fault analysis, characteristics, and conceptual descriptions of faults, and the relationships of attributes and sensors. All the results are critically important in identifying faults.",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688813/library-books-covers/nasa_techdoc_19960011791.jpg",
+      "imagePublicId": "library-books-covers/nasa_techdoc_19960011791",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688812/library-books/nasa_techdoc_19960011791.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/nasa_techdoc_19960011791.pdf",
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "A Natural Language Interface to Databases",
+      "author": "Ford, D. R",
+      "description": "The development of a Natural Language Interface (NLI) is presented which is semantic-based and uses Conceptual Dependency representation. The system was developed using Lisp and currently runs on a Symbolics Lisp machine.",
+      "copies": 8,
+      "copiesAvailable": 8,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688835/library-books-covers/nasa_techdoc_19920004460.jpg",
+      "imagePublicId": "library-books-covers/nasa_techdoc_19920004460",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688835/library-books/nasa_techdoc_19920004460.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/nasa_techdoc_19920004460.pdf",
+      "categories": [
+        "Databases"
+      ]
+    },
+    {
+      "title": "SYSTEM FOR AGRICULTURE RECOMMENDATION USING DATA MINING",
+      "author": "International Education and Research Journal",
+      "description": "Agriculture in today's life is not like as our forefather done. The strong Climatic changes due to many reasons like global warming cause difficulty to understand climatic conditions. So the farmers unable to understand which crop to select by which the production will improve. By understanding soil and climate conditions by using these data mining system farmers will be able to take right crop at right place which will improve yields. So it is easy for farmers to decide which crop to take in unpredictable climate conditions. This project will help to solve these agriculture problems using data mining algorithms. Algorithms like Genetic Algorithm (GA), Association Rule Mapping (ARM). Knowledge Discovery in Databases (KDD) is the centroid of this project from which we can really understand the concept of data mining.",
+      "copies": null,
+      "copiesAvailable": null,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688849/library-books-covers/editor_ierj_07.jpg",
+      "imagePublicId": "library-books-covers/editor_ierj_07",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688848/library-books/editor_ierj_07.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/editor_ierj_07.pdf",
+      "categories": [
+        "Databases"
+      ]
+    },
+    {
+      "title": "XNXNXNXN Cube Algorithms PDF Free Download",
+      "author": "Public",
+      "description": "XNXNXNXN Cube Algorithms PDF XNXNXNXN Cube Algorithms PDF Download for free using the direct download link given at the bottom of this article. Hello, Today we share with you xnxnxnxn Cube Algorithms PDF which is also Rubik’s Cube Revenge is another version of the previous Rubik’s Cube puzzle. Rubik’s cube was invented by Ernő Rubik in 1974. Ernő Rubik is one of the most successful inventors and architects in the world. The Rubik’s Cube is a widely popular mechanical puzzle that requires a series of movement sequences, or algorithms, in order to be solved. Rubik’s Cube is probably one of the most illustrious puzzles up to date. And the reason made it so prominent is still not certain. Since its invention in 1974 by Hungarian sculptor and professor of architecture Erno Rubik, it has captured the imagination of millions of all ages and is widely considered to be the world’s best-selling toy. XNXNXNXN Cube Algorithms PDF can be download from the link given at the bottom of this page. xnxnxnxn Cube Algorithms Rubik’s Revenge Solution Hints Booklet Revenge – The Ultimate Challenge 2 Meet Your Revenge 3 Twisting Hints 5 General Hints 8 Notation System 12 Revenge Sequences 19 Solving Rubik’s Revenge 28 More Revenge 33 Standard notation for the cube is Up, Down, Right, Left, Face, and Back (U, D, R, L, F, B). These refer to the different layers of the cube. When the notation has an apostrophe (e.g., U’), that means you should move that layer counter-clockwise 90 degrees. See the full list of movement notations below.. XNXNXNXN Cube Algorithms PDF",
+      "copies": 7,
+      "copiesAvailable": 7,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688860/library-books-covers/xnxnxnxn-cube-algorithms-pdf-free-download.jpg",
+      "imagePublicId": "library-books-covers/xnxnxnxn-cube-algorithms-pdf-free-download",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688859/library-books/xnxnxnxn-cube-algorithms-pdf-free-download.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/xnxnxnxn-cube-algorithms-pdf-free-download.pdf",
+      "categories": [
+        "Algorithms"
+      ]
+    },
+    {
+      "title": "Matters Computational: Ideas, Algorithms, Source Code",
+      "author": "Jörg Arndt",
+      "description": "This book provides algorithms and ideas for computationalists. Subjects treated include low-level algorithms, bit wizardry, combinatorial generation, fast transforms like the Fourier transform, and fast arithmetic for both real numbers and finite fields. Various optimization techniques are described and the actual performance of many given implementations is examined. The focus is on material that does not usually appear in textbooks on algorithms. The implementations are done in C++ and the GP language, written for POSIX-compliant platforms such as the Linux and BSD operating systems. Available in Hardcover from Springer .",
+      "copies": 4,
+      "copiesAvailable": 4,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688886/library-books-covers/fxtbook.jpg",
+      "imagePublicId": "library-books-covers/fxtbook",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688886/library-books/fxtbook.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/fxtbook.pdf",
+      "categories": [
+        "Algorithms"
+      ]
+    },
+    {
+      "title": "Hacking Secret Ciphers With Python",
+      "author": "Al Sweigart",
+      "description": "Hacking Secret Ciphers with Python teaches complete beginners how to program in the Python programming language. The book features the source code to several ciphers and hacking programs for these ciphers. The programs include the Caesar cipher, transposition cipher, simple substitution cipher, multiplicative & affine ciphers, Vigenere cipher, and hacking programs for each of these ciphers. The final chapters cover the modern RSA cipher and public key cryptography. Proceeds from sales of this book are donated to the Electronic Frontier Foundation, the Creative Commons, and the Tor Project. Archived by Unglue.it",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688912/library-books-covers/hackingciphers.jpg",
+      "imagePublicId": "library-books-covers/hackingciphers",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688912/library-books/hackingciphers.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/hackingciphers.pdf",
+      "categories": [
+        "Cryptography"
+      ]
+    },
+    {
+      "title": "Miguel Serrano: Collected Works (English)",
+      "author": "Miguel Serrano",
+      "description": "Miguel Serrano: Collected Works (English) by Miguel Serrano.",
+      "copies": null,
+      "copiesAvailable": null,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688932/library-books-covers/miguel-serrano_202309.jpg",
+      "imagePublicId": "library-books-covers/miguel-serrano_202309",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688932/library-books/miguel-serrano_202309.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/miguel-serrano_202309.pdf",
+      "categories": [
+        "Cryptography"
+      ]
+    },
+    {
+      "title": "Target of Desire: Episode 1",
+      "author": "Osgoode Media",
+      "description": "What happens when a video game character is self-aware? Maia is a video game character, who is followed by men in suits, everywhere she goes, and she doesn't know why. She fights for survival while trying to solve her mystery and understand her reality. Maria is a cryptic character. The only thing that she reveals about herself is that she \"works at the University.\" She blogs (and is on social media) under the username of \"IamNamedMaria\", where she speculates about the nature of reality.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688949/library-books-covers/TargetOfDesireEpisode1.jpg",
+      "imagePublicId": "library-books-covers/TargetOfDesireEpisode1",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688948/library-books/TargetOfDesireEpisode1.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/TargetOfDesireEpisode1.pdf",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "title": "Blindsight",
+      "author": "Watts, Peter, 1958-",
+      "description": "The Hugo Award–nominated novel by “a hard science fiction writer through and through and one of the very best alive.” — The Globe and Mail Two months have past since a myriad of alien objects clenched about the Earth, screaming as they burned. The heavens have been silent since—until a derelict space probe hears whispers from a distant comet. Something talks out there: but not to us. Who should we send to meet the alien, when the alien doesn’t want to meet? Send a linguist with multiple-personality disorder and a biologist so spliced with machinery that he can’t feel his own flesh. Send a pacifist warrior and a vampire recalled from the grave by the voodoo of paleogenetics. Send a man with half his mind gone since childhood. Send them to the edge of the solar system, praying you can trust such freaks and monsters with the fate of a world. You fear they may be more alien than the thing they’ve been sent to find—but you’d give anything for that to be true, if you knew what was waiting for them. . . .",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688958/library-books-covers/PeterWattsBlindsight.jpg",
+      "imagePublicId": "library-books-covers/PeterWattsBlindsight",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688958/library-books/PeterWattsBlindsight.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/PeterWattsBlindsight.pdf",
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "title": "Brian David Hill v. United States of America (1:13-cr-435-1)(1:17-cv-1036)",
+      "author": "U.S. District Court, Petitioner Brian D. Hill of USWGO",
+      "description": "Addendum to https://archive.org/details/USAvHill Actual Innocence Post-conviction relief motion, brief, evidence, Exhibits, and any further Orders from the U.S. District Court. Brian D. Hill (Defendant/Petitioner) has filed a Motion to vacate, set aside, or correct a sentence (2255 motion). This motion has the ability of overturning Brian David Hill's wrongful conviction and grant him a certificate of innocence. Brian is pleading his innocence with 53 Exhibits, 5 Additional Evidence Declarations, and discs as evidence to prove that Brian D. Hill of USWGO Alternative News is actually innocent. I will update whenever I can so keep checking back. Old description of case prior to actual innocence Habeas Corpus motion: United States of America v. Brian David Hill (U.S. v. Hill), Criminal Case in the United States District Court for the Middle District of North Carolina, in Greensboro, NC. This criminal case is about the legal battle between the government and Brian D. Hill the former USWGO Alternative News reporter. He was accused of possession of child pornography, but Brian has stated under Declaration/Affidavit that he maintains his legal Innocence to the indictment charge. Upon showing of cause that he is factually Innocent, he will prove his innocence which will reverse his wrongful conviction. Writ of Habeas Corpus petition under a 2255 Motion can be granted upon any valid legal ground which includes Constitutional issues and showing of Actual Innocence. New Evidence can be filed with the petition unlike with an Appeal which covers only what was on the record at the time of Judgment. New Evidence has been filed after Brian D. Hill's conviction and final judgment. The new evidence can slowly add up to the acquittal and proven Innocence of the Defendant. Alibis, Affidavits, forensic examinations, investigations into corruption in law enforcement, and other forms of evidence can all contribute towards convincing the Judge that the Defendant is Innocent which can overturn his conviction and vacate his sentence. Since Brian D. Hill is a former alternative News reporter, that can make him a target of a potential set up attempt. The framing of Brian would help the political cause of his adversaries. However the frame up of Brian didn't just damage his reputation which is the sole intent of frame ups is to discredit an adversary. The frame up caused all of his legal rights to be taken away from him and is now suffering under a Sentence of Supervised Release by the Probation Office, and being treated like a criminal while forced to serve as a Sex Offender. Brian can no longer use the Internet without permission, cannot even travel out of state or even out of his federal district, cannot go on dating websites including Match.com, lost his Fourth Amendment right against unreasonable search and seizures, lost his right to vote, and lost other rights that affect his life beyond politics and debate. His young life was thrown down the toilet by this child porn charge since he was 22 years old. He is fighting for being release from his entire sentence. He wants his conviction off of his record. Brian isn't the only innocent man or woman to be falsely accused of child pornography. U.S. Court of Appeals, Fourth Circuit docket entries Archive 1 U.S. Court of Appeals, Fourth Circuit docket entries Archive 2 (RECAP) See News articles in alternative media discussing about the frame ups. Former Alternative Media reporter punished for texting Federal Judge about his innocence New Evidence is filed in U.S. District Court concerning USWGO Brian D. Hill’s Innocence Child porn was downloading on USWGO reporter Brian D. Hill’s computer while under SBI and Mayodan Police custody, Whistleblower exposes USWGO Alt New’s Brian D. Hill files response to the Government’s MOTION, had a second child porn set up attempted on him USWGO Brian D. Hill fires lawyer, and forced to take Polygraph; Law Enforcement Whistleblower reports Brian’s set up on child porn Former Alternative Media Head appealing criminal conviction, claimed he was framed with child pornography Alternative news reporter turns over cell phone to law enforcement to investigate Whistleblower emails in regards to the child porn set up Framed with child porn after he stood up at the Mayodan Town Council against the unconstitutional provisions of the National Defense Authorization Act for Fiscal Year 2012 (NDAA) federal law. Mayodan is in Rockingham County, North Carolina where he was initially charged then arraigned in Greensboro, NC at the L. Richardson Preyer Federal Building and U.S. Courthouse. The State Bureau of Investigation in North Carolina was involved throughout the criminal investigation against Brian. The two Agents that are involved were SBI Special Agent Gerald Thomas and SBI Special Agent Rodney White. Rodney V. White works for the regional office of the SBI in Greensboro, NC. He had decided not to transfer all seized property to the Triad Crime Laboratory in the sam",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793688976/library-books-covers/HillvUSA.jpg",
+      "imagePublicId": "library-books-covers/HillvUSA",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793688975/library-books/HillvUSA.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/HillvUSA.pdf",
+      "categories": [
+        "Detective"
+      ]
+    },
+    {
+      "title": "United States of America v. Brian David Hill (1:13-cr-435-1)",
+      "author": "U.S. District Court Public Records",
+      "description": "while these archives will remain online for the sake of researching into conspiratorial thought, it is imperative to keep in mind that these items do not accurately reflect reality, and are made to promote an agenda - to imply that there is some kind of vast conspiracy against \"alternate news\" \"alternate news\" is better described as \"alternative to news.\" when it comes to the far right, the phrase \"every accusation is a confession\" has been proven right repeatedly United States of America v. Brian David Hill (U.S. v. Hill), Criminal Case in the United States District Court for the Middle District of North Carolina, in Greensboro, NC. This criminal case is about the legal battle between the government and Brian D. Hill the former USWGO Alternative News reporter. He was accused of possession of child pornography, but Brian has stated under Declaration/Affidavit that he maintains his legal Innocence to the indictment charge. Upon showing of cause that he is factually Innocent, he will prove his innocence which will reverse his wrongful conviction. Writ of Habeas Corpus petition under a 2255 Motion can be granted upon any valid legal ground which includes Constitutional issues and showing of Actual Innocence. New Evidence can be filed with the petition unlike with an Appeal which covers only what was on the record at the time of Judgment. New Evidence has been filed after Brian D. Hill's conviction and final judgment. The new evidence can slowly add up to the acquittal and proven Innocence of the Defendant. Alibis, Affidavits, forensic examinations, investigations into corruption in law enforcement, and other forms of evidence can all contribute towards convincing the Judge that the Defendant is Innocent which can overturn his conviction and vacate his sentence. Since Brian D. Hill is a former alternative News reporter, that can make him a target of a potential set up attempt. The framing of Brian would help the political cause of his adversaries. However the frame up of Brian didn't just damage his reputation which is the sole intent of frame ups is to discredit an adversary. The frame up caused all of his legal rights to be taken away from him and is now suffering under a Sentence of Supervised Release by the Probation Office, and being treated like a criminal while forced to serve as a Sex Offender. Brian can no longer use the Internet without permission, cannot even travel out of state or even out of his federal district, cannot go on dating websites including Match.com, lost his Fourth Amendment right against unreasonable search and seizures, lost his right to vote, and lost other rights that affect his life beyond politics and debate. His young life was thrown down the toilet by this child porn charge since he was 22 years old. He is fighting for being release from his entire sentence. He wants his conviction off of his record. Brian isn't the only innocent man or woman to be falsely accused of child pornography. U.S. Court of Appeals, Fourth Circuit docket entries Archive 1 U.S. Court of Appeals, Fourth Circuit docket entries Archive 2 (RECAP) See News articles in alternative media discussing about the frame ups. Former Alternative Media reporter punished for texting Federal Judge about his innocence New Evidence is filed in U.S. District Court concerning USWGO Brian D. Hill’s Innocence Child porn was downloading on USWGO reporter Brian D. Hill’s computer while under SBI and Mayodan Police custody, Whistleblower exposes USWGO Alt New’s Brian D. Hill files response to the Government’s MOTION, had a second child porn set up attempted on him USWGO Brian D. Hill fires lawyer, and forced to take Polygraph; Law Enforcement Whistleblower reports Brian’s set up on child porn Former Alternative Media Head appealing criminal conviction, claimed he was framed with child pornography Alternative news reporter turns over cell phone to law enforcement to investigate Whistleblower emails in regards to the child porn set up Framed with child porn after he stood up at the Mayodan Town Council against the unconstitutional provisions of the National Defense Authorization Act for Fiscal Year 2012 (NDAA) federal law. Mayodan is in Rockingham County, North Carolina where he was initially charged then arraigned in Greensboro, NC at the L. Richardson Preyer Federal Building and U.S. Courthouse. The State Bureau of Investigation in North Carolina was involved throughout the criminal investigation against Brian. The two Agents that are involved were SBI Special Agent Gerald Thomas and SBI Special Agent Rodney White. Rodney V. White works for the regional office of the SBI in Greensboro, NC. He had decided not to transfer all seized property to the Triad Crime Laboratory in the same city as the SBI Office he worked at, but decided to analyze his computers himself without any known supervision. Brian has called for a investigation by the FBI into his case. Brian has asked the FBI and SBI to look for evidence of computer viruses and ",
+      "copies": null,
+      "copiesAvailable": null,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793689004/library-books-covers/USAvHill.jpg",
+      "imagePublicId": "library-books-covers/USAvHill",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793689003/library-books/USAvHill.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/USAvHill.pdf",
+      "categories": [
+        "Detective"
+      ]
+    },
+    {
+      "title": "Documents on Diplomacy: Primary Source Documents and Lessons from the World of Foreign Affairs",
+      "author": "U.S. Department of State, Office of the Historian",
+      "description": "This is a copy of the contents of the two CD-ROM discs from the project, \"Documents on Diplomacy: Primary Source Documents and Lessons from the World of Foreign Affars 1775-2011.\" They were created and distributed by the U.S. Department of State in 2011 to celebrate the agency's 150th anniversary. According to the project's liner notes, the discs are intended for use by \"secondary school teachers and their students\", and contain \"more than 300 primary source documents, paired with classroom-ready lessons, covering key events from 1775 to 2011: lessons that use art, music, dance and drama.\"",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793689026/library-books-covers/Documents-On-Diplomacy.jpg",
+      "imagePublicId": "library-books-covers/Documents-On-Diplomacy",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793689025/library-books/Documents-On-Diplomacy.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/Documents-On-Diplomacy.pdf",
+      "categories": [
+        "History"
+      ]
+    },
+    {
+      "title": "Attakapas Gazette 1966-1994",
+      "author": "Attakapas Historical Association",
+      "description": "Attakapas Gazette 1966-1994 by Attakapas Historical Association.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://res.cloudinary.com/dg3qdvk22/image/upload/v1793689047/library-books-covers/AttakapasGazette.jpg",
+      "imagePublicId": "library-books-covers/AttakapasGazette",
+      "dataSource": "INTERNAL",
+      "bookUrl": "https://res.cloudinary.com/dg3qdvk22/raw/upload/v1793689046/library-books/AttakapasGazette.pdf",
+      "previewUrl": null,
+      "pdfPublicId": "library-books/AttakapasGazette.pdf",
+      "categories": [
+        "History"
+      ]
+    },
+    {
+      "title": "The Political Economy of Java's Northeast Coast, c. 1740-1800",
+      "author": "Hui Kian Kwee",
+      "description": "This book is a study of the political economy of Java's Northeast Coast from 1743, when the VOC emerged as its ruler, until the end of the eighteenth century. The focus is on the various power-holders - namely coastal Javanese regents, Mataram rulers, Chinese merchants and Company authorities - and how they accommodated the changes brought about with the power shift, what their primary resources were and how they tried to maximize their advantages in the new politico-economic setting. This study also shows how the Company, despite being the ruler, had to compromise with these power-holders and satisfy their needs to optimize its own gains.",
+      "copies": 7,
+      "copiesAvailable": 7,
+      "img": "https://books.google.com/books/content?id=Ks1GEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=Ks1GEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=Ks1GEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "Information Technology Applications in Industry II",
+      "author": "Prasad Yarlagadda",
+      "description": "Selected, peer reviewed papers from the 2013 2nd International Conference on Information Technology and Management Innovation (ICITMI 2013), July 23-24, 2013, Zhuhai, China",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=2NSyDwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=2NSyDwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=2NSyDwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "Oracle PL/SQL Programming",
+      "author": "Steven Feuerstein",
+      "description": "The authors have revised and updated this bestseller to include both the Oracle8i and new Oracle9i Internet-savvy database products.",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://books.google.com/books/content?id=47WzweLc0uAC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=47WzweLc0uAC",
+      "previewUrl": "https://play.google.com/books/reader?id=47WzweLc0uAC",
+      "pdfPublicId": null,
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "程序员修炼之道：程序设计入门30讲",
+      "author": "吕云翔，傅义主编",
+      "description": "本书收录了与程序设计基础知识相关的30个问题。它们是大部分初次接触编程的读者共有的问题。这些问题的答案并不复杂，但是消化吸收它们却不是一个简单的过程。这需要读者培养计算思维，学习从程序的视角看问题。当你可以回答本书所有的问题时，相信你已经越过了程序设计的第一道门槛。 本书分为6部分，分别是：入门学堂、内存模型、初窥算法、面向对象、认识程序、编程之道。在入门学堂这部分中，主要介绍程序设计最基础的知识，例如如何编写第一个Java程序、第一个C++程序，学习调试程序等。在内存模型这部分中，我们将学习指针、引用、栈和堆、参数传递等内存相关的知识。初窥算法部分围绕基础的数据结构和算法展开，如链表、递归算法、搜索算法等。在面向对象这部分中，我们将围绕面向对象程序设计的三大特性展开学习。认识程序部分则介绍更多程序设计方面的知识，如异常处理机制、输入输出流、多线程编程等。编程之道部分讲述提升代码质量的方法，编程不仅是一项工程性的工作，更是一项艺术工作，这一部分就围绕程序设计的艺术性来展开。 本书面向所有计算机相关专业的学生，也面向所有对程序设计感兴趣的入门学习者，只要对本书中的任何问题感到疑惑，并且想知道背后答案的读者，都可以阅读本书。",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=Ryf7DwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=Ryf7DwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=Ryf7DwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "Handbook of Subsistence Stores, 1900",
+      "author": "United States. War Department",
+      "description": "This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it. This work was reproduced from the original artifact, and remains as true to the original work as possible. Therefore, you will see the original copyright references, library stamps (as most of these works have been housed in our most important libraries around the world), and other notations in the work. This work is in the public domain in the United States of America, and possibly other nations. Within the United States, you may freely copy and distribute this work, as no entity (individual or corporate) has a copyright on the body of the work. As a reproduction of a historical artifact, this work may contain missing or blurred pages, poor pictures, errant marks, etc. Scholars believe, and we concur, that this work is important enough to be preserved, reproduced, and made generally available to the public. We appreciate your support of the preservation process, and thank you for being an important part of keeping this knowledge alive and relevant.",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://books.google.com/books/content?id=JVctAQAAMAAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=JVctAQAAMAAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=JVctAQAAMAAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Java"
+      ]
+    },
+    {
+      "title": "JavaScript__/",
+      "author": "__,_富_主_",
+      "description": "�在互_网_展的早期,JavaScript就已_成_支_网__容交互 体_的基_技_。__了大_20 年的_展,JavaScript的技_和能力 都_生了天翻地覆的_化,_在的JavaScript毫_疑_已_成了世界 上使用范_最_的_件平台———互_网———的核心技_。 JavaScript是 Web__中的一种_本_程_言,也是一种通用的、 跨平台的、基于_象和事件__并具有安全性的_本_言。它不需要 _行__,而是直接嵌入 HTML _面中,把___面__成支持用 _交互并__相_事件的___面。",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=EERbDwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=EERbDwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=EERbDwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Ajax Bible",
+      "author": "Steve Holzner, Ph.D.",
+      "description": "Build interactive Web applications with Ajax Create live searches and online spreadsheets Discover programming mistakes to avoid! Create blazing-fast Web applications with powerful Ajax If you think that mastering Ajax is too difficult, guess again. You can create Web applications that look and feel like desktop apps in less time than you think with the comprehensive Ajax instruction in this in-depth book. You'll find easy-to-follow tutorials, hundreds of tips and tricks, and so much practical information that even skilled developers will reach for this book first. Let this Bible be your guide as you jump into the hottest Web programming technology in years. * Master the fundamentals--JavaScript(r), XML, dynamic HTML, and CSS * Tie Ajax into Google with the Google(r) API * Handle simultaneous XMLHttpRequest objects in Ajax * Use Ajax frameworks such as Ruby on Rails, AjaxTags, and others * Understand the Document Object Model (DOM) * Create floating menus and effects with CSS * Encrypt data over plain HTTP using JavaScript * Adapt real-world examples to your own programs Companion Web site Find all the code used throughout the book at www.wiley.com/go/ajaxbible",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://books.google.com/books/content?id=PCEbAzB15IgC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=PCEbAzB15IgC",
+      "previewUrl": "https://play.google.com/books/reader?id=PCEbAzB15IgC",
+      "pdfPublicId": null,
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Ajax : A Beginner's Guide",
+      "author": "Steven Holzner",
+      "description": "Essential Skills--Made Easy! Learn how to use Ajax (Asynchronous JavaScript and XML) to create Web applications that mirror the richness of desktop applications. Using easy-to-follow examples, Ajax: A Beginner's Guide gets you started working with this cutting-edge collection of technologies in no time. Create XMLHttpRequest objects and use JavaScript, XML, DHTML, CSS, PHP, and more to build next-generation Web applications. You'll also find out about a variety of free, pre-written Ajax frameworks you can use right away. Designed for Easy Learning: Key Skills & Concepts--Lists of specific skills covered in the chapter Ask the Expert--Q&A sections filled with bonus information and helpful tips Try This--Hands-on exercises that show how to apply your skills Annotated Syntax--Example code with commentary that describes the programming techniques being illustrated",
+      "copies": 7,
+      "copiesAvailable": 7,
+      "img": "https://books.google.com/books/content?id=xxsjMYY2YpQC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=xxsjMYY2YpQC",
+      "previewUrl": "https://play.google.com/books/reader?id=xxsjMYY2YpQC",
+      "pdfPublicId": null,
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Professional Visual Basic 2015",
+      "author": "ศุภชัย สมพานิช",
+      "description": "อ่านเข้าใจง่าย อธิบายอย่างเป็นขั้นตอน มีตัวอย่างประกอบทุกหัวข้อ รองรับการพัฒนาทั้ง PC, Mobile และ Website เหมาะสำหรับนักเรียน นักศึกษา และผู้ที่สนใจพัฒนาแอพพลิเคชัน keyword: นิยาย, นิยายไทย, Thai novel, Thai ebook, hytexts, หนังสือ, idcpremier",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://books.google.com/books/content?id=XQDcDwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=XQDcDwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=XQDcDwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Facelets",
+      "author": "Robert Swarr",
+      "description": "Curious about Facelets, but short on time for trying a new product? This short cut shows you how to start developing web pages quickly with Facelets, the new JavaServer Faces-based templating framework. This short cut begins with an explanation of what Facelets is, how it works, and what it will do for you. Then, it shows you how to install Facelets, and teaches you how to build Facelets templates, how to create UI components without writing a single line of Java code, how to create custom Facelets tags, how to integrate AJAX into a Facelets application, and more. Facelets unleashes the power and versatility of Faces by replacing the default JSP view handler with an xhtml template compiler. This short cut shows how Facelets lessens development time and improves code reusability. Are you ready to build a top-notch JSF user interface with Facelets? Power up your computer and let's go.",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=_PKMfFziesAC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=_PKMfFziesAC",
+      "previewUrl": "https://play.google.com/books/reader?id=_PKMfFziesAC",
+      "pdfPublicId": null,
+      "categories": [
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Monty Python's Flying Circus",
+      "author": "Darl Larsen",
+      "description": "In 1969, the BBC aired the first episode of a new comedy series titled Monty Python's Flying Circus, and the rest, as they say, is history. An instant success, the show ran until 1974, producing a total of 45 episodes. Despite the show's very English humor and allusions to many things British, the series developed a cult following outside the U.K., particularly in the United States. Known for its outrageous humor, occasionally controversial content, and often silly spirit, Monty Python's Flying Circus poked fun at nearly all institutions—domestic or foreign, grand or intimate, sacred or not. Indeed, many of the allusions and references in the program were uniquely British and routinely obscure, and therefore, not always understood or even noticed outside the British Isles. This exhaustive reference identifies and explains the plethora of cultural, historical, and topical allusions of this landmark series. In this resource, virtually every allusion and reference that appeared in an episode—whether stated by a character, depicted in the mise-en-scene, or mentioned in the printed scripts—is identified and explained. Organized chronologically by episode, each entry is listed alphabetically, indicates what sketch it appeared in, and is cross-referenced between episodes. Entries cover literary and metaphoric allusions, symbolisms, names, peoples, and places; as well as the myriad social, cultural, and historical elements (photos, songs, slogans, caricatures) that populate and inform these episodes. Entries Include: ·\"Arabella Plunkett\" ·Group of famous characters from famous paintings ·Hell's Grannies ·HRH The Dummy Princess Margaret ·\"Kandinsky\" ·\"On the Dad's Liver Bachelors at Large\" ·Raymond Baxter type ·Scun ·\"Spanish Inquisition\" ·\"Third Parachute Brigade Amateur Dramatic Society\" ·\"total cashectomy\" ·\"Two-Sheds\" ·\"Umbonga's hostile opening\" ·Vicar sitting thin and unhappy in a pot ·\"What's all this then?\"",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://books.google.com/books/content?id=Ud9h3kdxQNQC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=Ud9h3kdxQNQC",
+      "previewUrl": "https://play.google.com/books/reader?id=Ud9h3kdxQNQC",
+      "pdfPublicId": null,
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework",
+      "author": "Dr. Poornima G. Naik",
+      "description": "Flask is a lightweight yet powerful Python web framework widely used for developing scalable and secure web applications. Its simplicity, flexibility, and modular design make it ideal for both beginners and professionals. Mastering Flask enhances employability by equipping learners with in-demand skills needed for backend development, RESTful API creation, and full-stack integration in modern web projects. Proficiency in Flask opens doors to roles in web development, software engineering, and tech startups. Chapter 1 introduces the foundational concepts of Flask, a lightweight and flexible Python web framework. Chapter 2 delves into the core concept of routing in Flask, which is essential for managing how users navigate a web application. Chapter 3 focuses on the integration of Jinja2 templating engine within Flask applications to create dynamic and modular web pages. Chapter 4 provides a comprehensive understanding of how Flask serves static content such as HTML, CSS, images, videos, and audio files. Chapter 5 delves into the foundational HTTP methods supported by Flask, such as GET, POST, PUT, and DELETE, and explains how these methods enable communication between clients and servers.",
+      "copies": 7,
+      "copiesAvailable": 7,
+      "img": "https://books.google.com/books/content?id=SehhEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=SehhEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=SehhEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "A Book about the Film Monty Python's The Meaning of Life",
+      "author": "Darl Larsen",
+      "description": "This reference identifies and explains the cultural, historical, and topical allusions in the filmMonty Python’s Meaning of Life, the Pythons’ third and final original feature as a complete group. In this resource, virtually every allusion and reference that appears in the film is identified and explained —from Britain’s waning Empire through the Winter of Discontent to Margaret Thatcher’s second-term mandate, from playing fields to battle fields, and from accountant pirates to sacred sperm. Organized chronologically by scene, the entries cover literary and metaphoric allusions, symbolisms, names, peoples, and places; as well as the many social, cultural, and historical elements that populate this film, and the Pythons’ work in general.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://books.google.com/books/content?id=dmiAEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=dmiAEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=dmiAEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "A Book about the Film Monty Python's Life of Brian",
+      "author": "Darl Larsen",
+      "description": "As a follow-up to their first true feature film, Monty Python and the Holy Grail, the comic troupe next decided to tackle a “shadow” version of the Christ story. Shot in the Middle East and produced during Margaret Thatcher’s ascendant years, the film satirized—among other matters—authoritarianism and religious zealotry. Upon its release, Monty Python’s Life of Brian was both a critical and commercial success, and has been since hailed as one of the greatest comedies of all time. But the film also faced backlash from religious groups for its blasphemy, perceived or otherwise. In A Book about the Film Monty Python's Life of Brian: All of the References from Assyrians to Zeffirelli, Darl Larsen identifies and examines the plethora of cultural, historical, and topical allusions in the film. In this resource, Larsen delineates virtually every allusion and reference that appears in the film—from first-century Jerusalem through 1970s Great Britain. Organized chronologically by scene, the entries in this cultural history cover literary and metaphoric allusions, symbolisms, names, peoples, and places, as well as the many social, cultural, and historical elements that populate this film. By closely examining each scene, this book explores the Pythons’ comparisons of the Roman and British Empires and of Pilate and Margaret Thatcher. In addition, Larsen helps to situate Life of Brian in the “Jesus” re-examination of the postwar period, while also taking a close look at the terror groups of first-century Judea and the modern world. A Book about the Film Monty Python's Life of Brian will appeal to scholars of history, film, British culture, and pop culture, as well as to the many fans of this iconic group.",
+      "copies": 7,
+      "copiesAvailable": 7,
+      "img": "https://books.google.com/books/content?id=fjxCDwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=fjxCDwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=fjxCDwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "深度学习入门：基于PyTorch和TensorFlow的理论与实现",
+      "author": "红色石头",
+      "description": "本书是一本系统介绍深度学习基础知识和理论原理的入门书籍。 本书从神经网络的基本结构入手，详细推导了前向传播与反向传播的数学公式和理论支持，详细介绍了如今各种优化神经网络的梯度优化算法和正则化技巧，给出了在实际应用中的超参数调试和网络训练的技巧。同时，也介绍了典型的卷积神经网络（CNN）和循环神经网络（RNN）。 除了介绍理论基础外，本书以Python为基础，详细介绍了如今主流的深度学习框架PyTorch和TensorFlow，并分别使用这两种框架来构建相应的项目，帮助读者从理论和实践中提高自己的深度学习知识水平。",
+      "copies": 4,
+      "copiesAvailable": 4,
+      "img": "https://books.google.com/books/content?id=xUNgEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=xUNgEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=xUNgEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Python"
+      ]
+    },
+    {
+      "title": "Machine Learning Theory and Applications",
+      "author": "Xavier Vasques",
+      "description": "Machine Learning Theory and Applications Enables readers to understand mathematical concepts behind data engineering and machine learning algorithms and apply them using open-source Python libraries Machine Learning Theory and Applications delves into the realm of machine learning and deep learning, exploring their practical applications by comprehending mathematical concepts and implementing them in real-world scenarios using Python and renowned open-source libraries. This comprehensive guide covers a wide range of topics, including data preparation, feature engineering techniques, commonly utilized machine learning algorithms like support vector machines and neural networks, as well as generative AI and foundation models. To facilitate the creation of machine learning pipelines, a dedicated open-source framework named hephAIstos has been developed exclusively for this book. Moreover, the text explores the fascinating domain of quantum machine learning and offers insights on executing machine learning applications across diverse hardware technologies such as CPUs, GPUs, and QPUs. Finally, the book explains how to deploy trained models through containerized applications using Kubernetes and OpenShift, as well as their integration through machine learning operations (MLOps). Additional topics covered in Machine Learning Theory and Applications include: Current use cases of AI, including making predictions, recognizing images and speech, performing medical diagnoses, creating intelligent supply chains, natural language processing, and much more Classical and quantum machine learning algorithms such as quantum-enhanced Support Vector Machines (QSVMs), QSVM multiclass classification, quantum neural networks, and quantum generative adversarial networks (qGANs) Different ways to manipulate data, such as handling missing data, analyzing categorical data, or processing time-related data Feature rescaling, extraction, and selection, and how to put your trained models to life and production through containerized applications Machine Learning Theory and Applications is an essential resource for data scientists, engineers, and IT specialists and architects, as well as students in computer science, mathematics, and bioinformatics. The reader is expected to understand basic Python programming and libraries such as NumPy or Pandas and basic mathematical concepts, especially linear algebra.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://books.google.com/books/content?id=KI_rEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=KI_rEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=KI_rEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Docker"
+      ]
+    },
+    {
+      "title": "도커, 컨테이너 빌드업!",
+      "author": "이현룡",
+      "description": "마이크로서비스 아키텍처(MicroService Architecture, MSA) 환경에서 최적의 컨테이너 서비스를 위한 도커 활용법 컨테이너 서비스를 위한 도커를 통해 오케스트레이션 도구인 스웜이나 쿠버네티스 운영, 클라우스 서비스까지 넘어가기 위해서는 무엇보다 도커의 구조와 기본 명령어 등의 활용을 제대로 이해해야 합니다. 그런 뒤에야 도커를 실무에 활용하여 애플리케이션을 배포할 수 있습니다. 이 책은 도커를 이용한 컨테이너 서비스를 업무 애플리케이션에 도입하고자 하는 모든 사람들이 도커의 기본부터 충실히 배울 수 있도록 구성되었습니다. 이 책을 통해 도커의 사용법을 충분히 습득하여 실제 컨테이너 서비스 업무에서 쿠버네티스나 클라우드를 제대로 활용할 수 있기를 바랍니다. 이 책의 특징 국내의 대표적인 DB, 빅데이터, 인프라 등과 관련된 수많은 교육 및 컨설팅 경험을 지닌 저자가 클라우드 네이티브 환경에서 필수적으로 알아야 하는 도커와 컨테이너 서비스를 꼭 필요한 내용만 알기 쉽게 서술했습니다. 순서대로 제공되는 실습을 통해 도커에 대한 기반을 탄탄하게 다질 수 있습니다. 또한, 도커를 활용한 컨테이너 서비스를 개발하기 위한 핵심 포인트와 실제 운영 환경에 적합한 실무 노하우를 습득할 수 있습니다. 다음 단계를 위한 연결 과정으로, 도커 스웜 활용과 AWS의 Elastic Container Service 배포 경험을 통해 다양한 오케스트레이션 기능을 접해 볼 수 있습니다.",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=DX9lEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=DX9lEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=DX9lEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Docker"
+      ]
+    },
+    {
+      "title": "Modern API Development with Spring 6 and Spring Boot 3",
+      "author": "Sourabh Sharma",
+      "description": "Discover ways to enhance your application's functionality through hands-on learning for designing, testing, securing, deploying, and maintaining production-ready APIs Key Features Learn how to design, develop, test, and deploy modern APIs in Java Explore techniques for optimizing API performance and handling errors Secure your APIs with industry-standard authentication and authorization techniques Get a free PDF eBook with the purchase of the print or Kindle book Book DescriptionSpring is a powerful and widely adopted framework for building scalable and reliable web applications in Java, complemented by Spring Boot, a popular extension to the framework that simplifies the setup and configuration of Spring-based applications. This book is an in-depth guide to harnessing Spring 6 and Spring Boot 3 for web development, offering practical knowledge of building modern robust web APIs and services. The book covers a wide range of topics that are essential for API development, including RESTful web service fundamentals, Spring concepts, and API specifications. It also explores asynchronous API design, security, designing user interfaces, testing APIs, and the deployment of web services. In addition to its comprehensive coverage, this book offers a highly contextual real-world sample app that you can use as a reference for building different types of APIs for real-world applications. This sample app will lead you through the entire API development cycle, encompassing design and specification, implementation, testing, and deployment. By the end of this book, you’ll have learned how to design, develop, test, and deploy scalable and maintainable modern APIs using Spring 6 and Spring Boot 3, along with best practices for bolstering the security and reliability of your applications and improving your application's overall functionality.What you will learn Create enterprise-level APIs using Spring and Java Understand and implement REST, gRPC, GraphQL, and asynchronous APIs for various purposes Develop real-world web APIs and services, from design to deployment Expand your knowledge of API specifications and implementation best practices Design and implement secure APIs with authorization and authentication Develop microservices-based solutions with workflow and orchestration engines Acquire proficiency in designing and testing user interfaces for APIs Implement logging and tracing mechanisms in your services and APIs Who this book is for This book is for novice Java programmers, computer science graduates, coding boot camp alumni, and newcomers to the realm of creating real-world web APIs and services. It is an invaluable resource for Java developers transitioning to web development, offering an all-encompassing introduction to web service development. If you possess knowledge of fundamental programming constructs, data structures, and algorithms in Java but lack practical web development experience, this book will serve as a bridge to cultivate the essential skills for entry into the role of a web developer.",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=xmHWEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=xmHWEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=xmHWEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Docker"
+      ]
+    },
+    {
+      "title": "그림으로 배우는 도커",
+      "author": "스즈키 료",
+      "description": "도커의 기본부터 고급 활용까지 쉽게 배우는 단계별 가이드 도커를 따라 하다 보면 명령어는 실행했지만, 정확히 어떻게 동작하는지 알기 어렵거나, 이미지를 만들었는데 컨테이너가 실행되지 않는 상황을 경험하게 됩니다. RUN과 CMD처럼 비슷해 보이는 개념이 실제로 무엇이 다른지 헷갈릴 때도 많습니다. 단순히 명령어를 입력하는 것만으로는 도커의 원리를 제대로 이해하기 어렵기 때문입니다. 이 책은 도커의 기초 개념부터 개발 환경 구축까지 핵심 내용을 단계적으로 익힐 수 있도록 구성된 입문서입니다. 명령어와 개념을 그림과 함께 설명해 누구나 쉽게 이해할 수 있으며, 실무에서 활용할 수 있는 다양한 예제도 제공합니다. 도커 컨테이너, 이미지, 네트워크, 볼륨 등 필수 개념을 익히고, 도커 컴포즈를 활용한 개발 환경 구성 방법까지 자세히 다룹니다. 또한, 운영 시 주의할 점과 디버깅 노하우를 소개해 실무에서 도커를 더욱 효과적으로 활용할 수 있도록 돕습니다. 이 책을 통해 도커를 제대로 이해하고 실무에 적용하는 방법을 단계별로 배워보세요.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://books.google.com/books/content?id=qWVMEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=qWVMEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=qWVMEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Docker"
+      ]
+    },
+    {
+      "title": "How Machine Learning is Innovating Today's World",
+      "author": "Arindam Dey",
+      "description": "Provides a comprehensive understanding of the latest advancements and practical applications of machine learning techniques. Machine learning (ML), a branch of artificial intelligence, has gained tremendous momentum in recent years, revolutionizing the way we analyze data, make predictions, and solve complex problems. As researchers and practitioners in the field, the editors of this book recognize the importance of disseminating knowledge and fostering collaboration to further advance this dynamic discipline. How Machine Learning is Innovating Today's World is a timely book and presents a diverse collection of 25 chapters that delve into the remarkable ways that ML is transforming various fields and industries. It provides a comprehensive understanding of the practical applications of ML techniques. The wide range of topics include: An analysis of various tokenization techniques and the sequence-to-sequence model in natural language processing explores the evaluation of English language readability using ML models a detailed study of text analysis for information retrieval through natural language processing the application of reinforcement learning approaches to supply chain management the performance analysis of converting algorithms to source code using natural language processing in Java presents an alternate approach to solving differential equations utilizing artificial neural networks with optimization techniques a comparative study of different techniques of text-to-SQL query conversion the classification of livestock diseases using ML algorithms ML in image enhancement techniques the efficient leader selection for inter-cluster flying ad-hoc networks a comprehensive survey of applications powered by GPT-3 and DALL-E recommender systems' domain of application reviews mood detection, emoji generation, and classification using tokenization and CNN variations of the exam scheduling problem using graph coloring the intersection of software engineering and machine learning applications explores ML strategies for indeterminate information systems in complex bipolar neutrosophic environments ML applications in healthcare, in battery management systems, and the rise of AI-generated news videos how to enhance resource management in precision farming through AI-based irrigation optimization. Audience The book will be extremely useful to professionals, post-graduate research scholars, policymakers, corporate managers, and anyone with technical interests looking to understand how machine learning and artificial intelligence can benefit their work.",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://books.google.com/books/content?id=vm4PEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=vm4PEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=vm4PEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence and Machine Learning Techniques for Civil Engineering",
+      "author": "Plevris, Vagelis",
+      "description": "In recent years, artificial intelligence (AI) has drawn significant attention with respect to its applications in several scientific fields, varying from big data handling to medical diagnosis. A tremendous transformation has taken place with the emerging application of AI. AI can provide a wide range of solutions to address many challenges in civil engineering. Artificial Intelligence and Machine Learning Techniques for Civil Engineering highlights the latest technologies and applications of AI in structural engineering, transportation engineering, geotechnical engineering, and more. It features a collection of innovative research on the methods and implementation of AI and machine learning in multiple facets of civil engineering. Covering topics such as damage inspection, safety risk management, and information modeling, this premier reference source is an essential resource for engineers, government officials, business leaders and executives, construction managers, students and faculty of higher education, librarians, researchers, and academicians.",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://books.google.com/books/content?id=RXeiEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=RXeiEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=RXeiEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Research Anthology on Machine Learning Techniques, Methods, and Applications",
+      "author": "Management Association, Information Resources",
+      "description": "Machine learning continues to have myriad applications across industries and fields. To ensure this technology is utilized appropriately and to its full potential, organizations must better understand exactly how and where it can be adapted. Further study on the applications of machine learning is required to discover its best practices, challenges, and strategies. The Research Anthology on Machine Learning Techniques, Methods, and Applications provides a thorough consideration of the innovative and emerging research within the area of machine learning. The book discusses how the technology has been used in the past as well as potential ways it can be used in the future to ensure industries continue to develop and grow. Covering a range of topics such as artificial intelligence, deep learning, cybersecurity, and robotics, this major reference work is ideal for computer scientists, managers, researchers, scholars, practitioners, academicians, instructors, and students.",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://books.google.com/books/content?id=fPZ7EAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=fPZ7EAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=fPZ7EAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Practical Automated Machine Learning on Azure",
+      "author": "Deepak Mukunthu",
+      "description": "Develop smart applications without spending days and weeks building machine-learning models. With this practical book, you’ll learn how to apply automated machine learning (AutoML), a process that uses machine learning to help people build machine learning models. Deepak Mukunthu, Parashar Shah, and Wee Hyong Tok provide a mix of technical depth, hands-on examples, and case studies that show how customers are solving real-world problems with this technology. Building machine-learning models is an iterative and time-consuming process. Even those who know how to create ML models may be limited in how much they can explore. Once you complete this book, you’ll understand how to apply AutoML to your data right away. Learn how companies in different industries are benefiting from AutoML Get started with AutoML using Azure Explore aspects such as algorithm selection, auto featurization, and hyperparameter tuning Understand how data analysts, BI professions, developers can use AutoML in their familiar tools and experiences Learn how to get started using AutoML for use cases including classification, regression, and forecasting.",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://books.google.com/books/content?id=tlKxDwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=tlKxDwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=tlKxDwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Machine Learning Asset Valuation",
+      "author": "Justus Wiedemann",
+      "description": "Master's Thesis from the year 2017 in the subject Business economics - Business Management, Corporate Governance, grade: 1,3, Zeppelin University Friedrichshafen (Chair of Econometrics and Finance), language: English, abstract: This Master Thesis introduces basic concepts and methods of Machine Learning as well as applying them on a virtual buy- or sell algorithm enabled by an accurately predicting classifier. In the first section, the historical development of Machine Learning is presented. Consequently, an array of classifiers is described in detail. The third section results in a python-based Machine Learning application of seven classifiers, a cross validation and in initializing the final valuation algorithm. The optimal classifier predicts following day Open Prizes for the S&P 500 with 72% accuracy outperforming market return by nearly 150% within the span of one month.",
+      "copies": 4,
+      "copiesAvailable": 4,
+      "img": "https://books.google.com/books/content?id=JvMxDwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=JvMxDwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=JvMxDwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Databases A Beginner's Guide",
+      "author": "Andy Oppel",
+      "description": "Essential Database Skills--Made Easy! Learn standard database design and management techniques applicable to any type of database. Featuring clear examples using both Microsoft Access and Oracle, Databases: A Beginner's Guide begins by showing you how to use Structured Query Language (SQL) to create and access database objects. Then, you'll discover how to implement logical design using normalization, transform the logical design into a physical database, and handle data and process modeling. You'll also get details on database security, online analytical processing (OLAP), connecting databases to applications, and integrating XML and object content into databases. Designed for Easy Learning Key Skills & Concepts--Chapter-opening lists of specific skills covered in the chapter Ask the Expert--Q&A sections filled with bonus information and helpful tips Try This--Hands-on exercises that show you how to apply your skills Notes--Extra information related to the topic being covered Self Tests--Chapter-ending quizzes to test your knowledge",
+      "copies": 7,
+      "copiesAvailable": 7,
+      "img": "https://books.google.com/books/content?id=GfRMor1kRCoC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=GfRMor1kRCoC",
+      "previewUrl": "https://play.google.com/books/reader?id=GfRMor1kRCoC",
+      "pdfPublicId": null,
+      "categories": [
+        "Databases"
+      ]
+    },
+    {
+      "title": "Encyclopedia of Database Technologies and Applications",
+      "author": "Rivero, Laura C.",
+      "description": "\"Addresses the evolution of database management, technologies and applications along with the progress and endeavors of new research areas.\"--P. xiii.",
+      "copies": 8,
+      "copiesAvailable": 8,
+      "img": "https://books.google.com/books/content?id=pVvnl1_9dbMC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=pVvnl1_9dbMC",
+      "previewUrl": "https://play.google.com/books/reader?id=pVvnl1_9dbMC",
+      "pdfPublicId": null,
+      "categories": [
+        "Databases"
+      ]
+    },
+    {
+      "title": "Database Management System",
+      "author": "Manish Soni",
+      "description": "Welcome to the world of Database Management System. This book is your gateway to understanding the fundamental concepts, principles, and practices that underpin the efficient and effective management of data in modern information systems. In today's data-driven age, where information is often referred to as the new oil, the role of DBMS cannot be overstated. Whether you are a student embarking on a journey of discovery, a professional seeking to enhance your knowledge, or an entrepreneur aiming to harness the power of data for your business, this book will serve as your comprehensive guide. This Book Matters because Databases are the backbone of nearly every organization, from multinational corporations to small start-ups. They store, organize, and retrieve data critical for decision-making, customer service, product development, and more. Understanding how to design, implement, and manage databases is a vital skill in the digital age.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://books.google.com/books/content?id=47A0EQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=47A0EQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=47A0EQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Databases"
+      ]
+    },
+    {
+      "title": "MCSE SQL Server 2000 Database Design and Implementation",
+      "author": "Thomas Moore",
+      "description": "MCAD/MCSD/MCSE Training Guide (70-229): SQL Server 2000 Database Design and Implementationis the perfect study guide to help you pass the 70-229 exam, which is an elective for the MCSD, MCAD, MCDBA, and MCSE programs. If you are preparing for this exam, you'll find our Training Guide to be the most effective self-study tool in the market! This book is your one-stop shop because of its teaching methodology, the accompanying PrepLogic testing software, and superior Web site support at www.examcram.com. The book follows the exam objectives and features numerous exercises to give you hands-on opportunities, exam tips that give you advice for test day, and warnings that alert you to possible mistakes. The Fast Facts section condenses the most important information for last-minute review, and the practice exam is representative of the actual exam. Each book in the Training Guide series is published under the direction of Series Editor Ed Tittel, the leading authority on IT certification. This book has been subjected to rigorous technical review by a team of industry experts, ensuring content is superior in both coverage and technical accuracy, and has earned the distinction of Cramsession Approved Study Material. The CD features PrepLogic Practice Tests, Preview Edition. This product includes one complete PrepLogic Practice Test with approximately the same number of questions found on the actual vendor exam. Each question contains full, detailed explanations of the correct and incorrect answers. The engine offers two study modes, Practice Test and Flash Review, full exam customization, and a detailed score report.",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://books.google.com/books/content?id=a1365oRKX8YC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=a1365oRKX8YC",
+      "previewUrl": "https://play.google.com/books/reader?id=a1365oRKX8YC",
+      "pdfPublicId": null,
+      "categories": [
+        "Databases"
+      ]
+    },
+    {
+      "title": "A Guide to Algorithm Design",
+      "author": "Anne Benoit",
+      "description": "Presenting a complementary perspective to standard books on algorithms, A Guide to Algorithm Design: Paradigms, Methods, and Complexity Analysis provides a roadmap for readers to determine the difficulty of an algorithmic problem by finding an optimal solution or proving complexity results. It gives a practical treatment of algorithmic complexity and guides readers in solving algorithmic problems. Divided into three parts, the book offers a comprehensive set of problems with solutions as well as in-depth case studies that demonstrate how to assess the complexity of a new problem. Part I helps readers understand the main design principles and design efficient algorithms. Part II covers polynomial reductions from NP-complete problems and approaches that go beyond NP-completeness. Part III supplies readers with tools and techniques to evaluate problem complexity, including how to determine which instances are polynomial and which are NP-hard. Drawing on the authors’ classroom-tested material, this text takes readers step by step through the concepts and methods for analyzing algorithmic complexity. Through many problems and detailed examples, readers can investigate polynomial-time algorithms and NP-completeness and beyond.",
+      "copies": 3,
+      "copiesAvailable": 3,
+      "img": "https://books.google.com/books/content?id=LyHSBQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=LyHSBQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=LyHSBQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Algorithms"
+      ]
+    },
+    {
+      "title": "Algorithm Design",
+      "author": "Michael T. Goodrich",
+      "description": "Are you looking for something different in your Algorithms text? Are you looking for an Algorithms text that offers theoretical analysis techniques as well as design patterns and experimental methods for the engineering of algorithms? Michael Goodrich and Roberto Tamassia, authors of the successful, Data Structures and Algorithms in Java, 2/e, have written Algorithm Design, a text designed to provide a comprehensive introduction to the design, implementation and analysis of computer algorithms and data structures from a modern perspective. Written for an undergraduate, junior-senior algorithms course this text offers several implementation case studies and uses Internet applications to motivate many topics such as hashing, sorting and searching.",
+      "copies": 4,
+      "copiesAvailable": 4,
+      "img": "https://books.google.com/books/content?id=BJRBETtWD8cC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=BJRBETtWD8cC",
+      "previewUrl": "https://play.google.com/books/reader?id=BJRBETtWD8cC",
+      "pdfPublicId": null,
+      "categories": [
+        "Algorithms"
+      ]
+    },
+    {
+      "title": "Configurable Intelligent Optimization Algorithm",
+      "author": "Fei Tao",
+      "description": "Presenting the concept and design and implementation of configurable intelligent optimization algorithms in manufacturing systems, this book provides a new configuration method to optimize manufacturing processes. It provides a comprehensive elaboration of basic intelligent optimization algorithms, and demonstrates how their improvement, hybridization and parallelization can be applied to manufacturing. Furthermore, various applications of these intelligent optimization algorithms are exemplified in detail, chapter by chapter. The intelligent optimization algorithm is not just a single algorithm; instead it is a general advanced optimization mechanism which is highly scalable with robustness and randomness. Therefore, this book demonstrates the flexibility of these algorithms, as well as their robustness and reusability in order to solve mass complicated problems in manufacturing. Since the genetic algorithm was presented decades ago, a large number of intelligent optimization algorithms and their improvements have been developed. However, little work has been done to extend their applications and verify their competence in solving complicated problems in manufacturing. This book will provide an invaluable resource to students, researchers, consultants and industry professionals interested in engineering optimization. It will also be particularly useful to three groups of readers: algorithm beginners, optimization engineers and senior algorithm designers. It offers a detailed description of intelligent optimization algorithms to algorithm beginners; recommends new configurable design methods for optimization engineers, and provides future trends and challenges of the new configuration mechanism to senior algorithm designers.",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=wQZPBAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=wQZPBAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=wQZPBAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Algorithms"
+      ]
+    },
+    {
+      "title": "Algorithmic Intimacy",
+      "author": "Anthony Elliott",
+      "description": "Artificial intelligence not only powers our cars, hospitals and courtrooms: predictive algorithms are becoming deeply lodged inside us too. Machine intelligence is learning our private preferences and discreetly shaping our personal behaviour, telling us how to live, who to befriend and who to date. In Algorithmic Intimacy, Anthony Elliott examines the power of predictive algorithms in reshaping personal relationships today. From Facebook friends and therapy chatbots to dating apps and quantified sex lives, Elliott explores how machine intelligence is working within us, amplifying our desires and steering our personal preferences. He argues that intimate relationships today are threatened not by the digital revolution as such, but by the orientation of various life strategies unthinkingly aligned with automated machine intelligence. Our reliance on algorithmic recommendations, he suggests, reflects a growing emergency in personal agency and human bonds. We need alternatives, innovation and experimentation for the interpersonal, intimate effort of ongoing translation back and forth between the discourses of human and machine intelligence. Accessible and compelling, this book sheds fresh light on the impact of artificial intelligence on the most intimate aspects of our lives. It will appeal to students in the social sciences and humanities and to a wide range of general readers.",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://books.google.com/books/content?id=n9GUEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=n9GUEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=n9GUEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Algorithms"
+      ]
+    },
+    {
+      "title": "Cryptography InfoSec Pro Guide",
+      "author": "Sean-Philip Oriyano",
+      "description": "Security Smarts for the Self-Guided IT Professional This complete, practical resource for security and IT professionals presents the underpinnings of cryptography and features examples of how security is improved industry-wide by encryption techniques. Cryptography: InfoSec Pro Guide provides you with an actionable, rock-solid foundation in encryption and will demystify even a few of the more challenging concepts in the field. From high-level topics such as ciphers, algorithms and key exchange, to practical applications such as digital signatures and certificates, the book delivers working tools to data storage architects, security mangers, and others security practitioners who need to possess a thorough understanding of cryptography. True to the hallmarks of all InfoSec Pro Guides, the book imparts the hard-learned lessons and experiences of knowledgeable professionals in security, providing know-how that otherwise takes years to learn. You’re led through the Why and How of cryptography, the history of the science, the components of cryptography and how it is applied to various areas in the field of security. Challenging crypto puzzles in every chapter Ready-to-implement cryptographic techniques explained Lingo—Common security terms defined so that you’re in the know on the job IMHO—Frank and relevant opinions based on the author’s years of industry experience Budget Note—Tips for getting security technologies and processes into your organization’s budget In Actual Practice—Exceptions to the rules of security explained in real-world contexts Your Plan—Customizable checklists you can use on the job now Into Action—Tips on how, why, and when to apply new skills and techniques at work",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://books.google.com/books/content?id=uaQjddiwNQIC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=uaQjddiwNQIC",
+      "previewUrl": "https://play.google.com/books/reader?id=uaQjddiwNQIC",
+      "pdfPublicId": null,
+      "categories": [
+        "Cryptography"
+      ]
+    },
+    {
+      "title": "Elliptic Curve Cryptography for Developers",
+      "author": "Michael Rosing",
+      "description": "Make your public key protocols smaller and more secure with this accessible guide to Elliptic Curve Cryptography. Elliptic Curve Cryptography for Developers introduces the mathematics of elliptic curves—a powerful alternative to the prime number-based RSA encryption standard. You’ll learn to deliver zero-knowledge proofs and aggregated multi-signatures that are not even possible with RSA mathematics. All you need is the basics of calculus you learned in high school. Elliptic Curve Cryptography for Developers includes: • Clear, well-illustrated introductions to key ECC concepts • Implementing efficient digital signature algorithms • State of the art zero-knowledge proofs • Blockchain applications with ECC-backed security The book gradually introduces the concepts and subroutines you’ll need to master with diagrams, flow charts, and accessible language. Each chapter builds on what you’ve already learned, with step-by-step guidance until you’re ready to write embedded systems code with advanced mathematical algorithms. About the technology The Elliptic Curve Cryptography (ECC) protocol secures everything from credit card transactions to the blockchain. With a little C code, high school calculus, and the techniques in this book, you can implement ECC cryptographic protocols that are smaller and more secure than the RSA-based systems in common use today. About the book Elliptic Curve Cryptography for Developers teaches you how ECC protocols work and how to implement them seamlessly in C code. Unlike academic cryptography books, this practical guide sticks to the minimum math and theory you need to get the job done. Author Mike Rosing illustrates each concept with clear graphics, detailed code, and hands-on exercises. As you go, you’ll practice what you learn by building two encryption systems for a blockchain application. What's inside • Efficient digital signature algorithms • Zero-knowledge proofs • ECC security for blockchain applications About the reader Readers need to understand basic calculus. Examples in C. About the author Michael Rosing’s career as a scientist, hardware engineer, and software developer includes high-energy physics, telephone switch engineering, and developing vision devices for the blind. The technical editor on this book was Mark Bissen. Table of Contents 1 Pairings over elliptic curves in cryptography Part 1 2 Description of finite field mathematics 3 Explaining the core of elliptic curve mathematics 4 Key exchange using elliptic curves 5 Prime field elliptic curve digital signatures explained 6 Finding good cryptographic elliptic curves Part 2 7 Description of finite field polynomial math 8 Multiplication of polynomials explained 9 Computing powers of polynomials 10 Description of polynomial division using Euclid’s algorithm 11 Creating irreducible polynomials 12 Taking square roots of polynomials Part 3 13 Finite field extension curves described 14 Finding low embedding degree elliptic curves 15 General rules of elliptic curve pairing explained 16 Weil pairing defined 17 Tate pairing defined 18 Exploring BLS multi-signatures 19 Proving knowledge and keeping secrets: Zero knowledge using pairings Appendix A Code and tools Appendix B Hilbert class polynomials Appendix C Variables list",
+      "copies": 6,
+      "copiesAvailable": 6,
+      "img": "https://books.google.com/books/content?id=0MgsEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=0MgsEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=0MgsEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Cryptography"
+      ]
+    },
+    {
+      "title": "Musical Cryptography. Empirical Analysis of Algorithms",
+      "author": "Shailly Ranjan",
+      "description": "Academic Paper from the year 2020 in the subject Musicology - Systematic musicology, , course: IMSc Mathematics and Computing, language: English, abstract: With an onset of electronic commerce and portable devices for communication, cryptology has become an exceedingly important science in the present day. The diversity of applications in which crypto-algorithms have to operate have increased and hence the requirement for the efficient algorithms have grown. Confidential information of a government or private agency or department is secured through the use of Cryptography. Musical properties, for example, notes of which the music is made are not consistent and shift from one arrangement to another. Same tune played by various composers shows a variety in the succession of notes utilized along with different qualities of a musical organization, for example, term of each note and the recurrence at which each note is played. Such a variety can be utilized to encode the message. In this work, we have joined the utilization of Hindustani (North Indian) melodic notes to encode messages and used this method on three ragas to test the robustness of the algorithm with different input size. We have utilized a semi-natural composition procedure to produce note successions of Indian music which would then be able to be utilized as a device for message stowing away. This from the outset place guarantees that the message is avoided the interloper and second it gives another irregular arrangement of notes each time same message is sent. So the very motivation behind a Cryptographic calculation is served. The scrambled message as melodic notes is at that point sent to the planned beneficiary as a melodic structure which helps in opposing the gatecrasher of detecting any classified data that is being sent over the correspondence channel.",
+      "copies": 8,
+      "copiesAvailable": 8,
+      "img": "https://books.google.com/books/content?id=u3cCEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=u3cCEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=u3cCEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Cryptography"
+      ]
+    },
+    {
+      "title": "Die Darstellung zukünftiger Gesellschaften in der Science-Fiction-Literatur in H.G. Wells \"Die Zeitmaschine\"",
+      "author": "Andreas Plank",
+      "description": "Diese Arbeit untersucht Die Darstellung zukünftiger Gesellschaften in der Science-Fiction-Literatur in H.G. Wells „Die Zeitmaschine“, dabei wird wie folgt vorgegangen: Kapitel 2 bemüht sich erstens um eine Definition des Begriffs Science-Fiction,geht auf damit verbundene Problematiken ein, wobei hier die Forschungsposition von Sarah Pohlmann herangezogen wird, splittet den Terminus etymologisch im Sinne Peter Schlobinskis und Oliver Siebolds, verweist auf differente Definitionstraditionen nach Ulrich Suerbaum, exemplifiziert an den Begriffsbestimmungen von Robert A. Heinlein und Theodore Sturgeon, ehe auf eine weit gefasste Definition von Ulrich Suerbaum verwiesen wird. In einem zweiten Schritt wird versucht Science-Fiction von der Phantastischen Literatur abzugrenzen, wobei hier die Thesen von Andreas Ohme, Karlheinz Steinmüller, Florian Marzin und Tzvetan Todorov zum Tragen kommen. Anschließend wird knapp auf eine Typologisierung von Karlheinz Steinmüller verwiesen und der hierfür essentielle Terminus Novum nach Darko Suvin erläutert, ehe im abschließenden Teil des Kapitels auf das Motiv der Zeitreise, mit Konnexion auf die Relativitätstheorie Albert Einsteins einerseits und dem Aufzeigen der Beziehung des Primärtextes Die Zeitmaschine auf das Motiv der Zeitreise andererseits, mittels der Forschungspositionen von Harald Lesch, Harald Zaun, Peter Schlobinsi und Oliver Siebold erläutert wird. Kapitel 3 fragt konkret nach der Darstellung zukünftiger Gesellschaften , wobei in drei Schritten vorgegangen wird: Punkt 3.1 schlägt eine Schneise zum viktorianischen England und sucht Parallelen zwischen der Klassengesellschaft Englands und den fiktiven Zukunftsgesellschaften im Primärtext.Im Punkt 3.2 wird der Einfluss der Thesen Darwins auf das Primärwerk sowie die Influenz des Sozialdarwinismus auf den Autor Herbert George Wells diskutiert. Punkt 3.1 widmet sich der Darstellung von Utopie und Antiutopie im Primärwerk,wobei zuallererst der Begriff Utopie, beziehungsweise knapp dessen Historie erläutert werden soll, ausgehend von den Thesen Uwe Spörls und Richard Saages,ehe im Anschluss die Bedeutung von Dystopie auf das Primärwerk, nach Hans- Ulrich Seeber diskutiert wird. Das gesamte Kapitel 3 bemüht sich bei allen genannten Punkten stets nachkonkreter Lokalisierung von Beispielen im Primärwerk. Kapitel 4 fasst die wesentlichen Forschungsergebnisse in einem Fazit zusammen.",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=zbGeAXssczQC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=zbGeAXssczQC",
+      "previewUrl": "https://play.google.com/books/reader?id=zbGeAXssczQC",
+      "pdfPublicId": null,
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "title": "Das Star Trek Fandom",
+      "author": "Christian Goldemann",
+      "description": "Studienarbeit aus dem Jahr 2009 im Fachbereich Medien / Kommunikation - Film und Fernsehen, Merz Akademie - Hochschule für Gestaltung Stuttgart, Veranstaltung: VK Theorie, Sprache: Deutsch, Abstract: Im Rahmen des Projektes „Formen des Gemeinsamen“, bei Dr. H. D., befasse ich mich mit dem Thema Star Trek Fandom. Um dieses Thema näher zu erklären gebe ich hier einen Überblick über die Geschichte der Science Fiction und was darunter überhaupt zu verstehen ist. Darauf folgt ein kleiner Einblick in die Welt von Star Trek, um dann schließlich den Zugang und das Verständnis zum großen Star Trek Fandom zu finden. Nicht nur mit den Augen der Fans betrachtet, sondern auch allgemein, sind Zukunftsdarstellungen sehr interessant und immer schon Thema der Menscheit gewesen. Science Fiction und die verschiedenen Zukunftsvisionen lassen uns nicht nur träumen, sondern sie regen auch unsere Fantasien an und machen Lust auf mehr. Mehr Wissen und mehr Erfahrung. Science Fiction lässt uns in Welten vordringen, die nie ein Mensch zuvor gesehen hat.",
+      "copies": 8,
+      "copiesAvailable": 8,
+      "img": "https://books.google.com/books/content?id=z-ETF28-5bIC&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=z-ETF28-5bIC",
+      "previewUrl": "https://play.google.com/books/reader?id=z-ETF28-5bIC",
+      "pdfPublicId": null,
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "title": "Formen und Funktion der Wissensvermittlung in \"Der Schwarm\" von Frank Schätzing",
+      "author": "Valerie Till",
+      "description": "Bachelorarbeit aus dem Jahr 2017 im Fachbereich Germanistik - Neuere Deutsche Literatur, Note: 1,3, Christian-Albrechts-Universität Kiel, Sprache: Deutsch, Abstract: In der vorliegenden Arbeit soll der Frage nachgegangen werden, auf welche Weise Frank Schätzing die Wissenschaft in seinen Roman „Der Schwarm“ integriert. Es soll ermittelt werden, zu welchem Zweck die Fiktion mit faktualen Elementen vermischt wird. „Auf tausend Seiten vermittelt der Roman den letzten Stand der Wissenschaft in einer Reihe von Disziplinen, ohne dabei an Spannung oder Lesbarkeit einzubüßen.“ Der Roman „Der Schwarm“ von Frank Schätzing vereint die Spannung eines Thrillers mit der Flut an Informationen, die normalerweise nur ein Sachbuch liefert. Das dystopische Szenario von lernfähigen Einzellerkollektiven aus der Tiefsee, die die gesamte Menschheit bedrohen, wird begleitet von ausführlichen Exkursen über Meeresbiologie, Methanvorkommen und Tsunamis. Die Untermauerung der Geschichte mit wissenschaftlich belegten Informationen sorgt dafür, dass der Thriller den Leser nicht nur unterhält, sondern zusätzlich belehrt. Literaturkritikern zufolge wächst dieser Anspruch des Lesers an die Belletristik, mit aufwendig recherchiertem Hintergrundwissen versorgt zu werden. Aus ebendiesem Zweck ergibt sich die Relevanz des in dieser Arbeit zu untersuchenden Themas der Funktion der Wissensvermittlung in Schätzings Roman. Es wird betrachtet, wie sachliches Wissen, in diesem Fall wissenschaftliche Erkenntnisse und sogar ökologische Botschaften, mithilfe eines Romans vermittelt werden können. Die Erkenntnisse dieser Arbeit können somit sowohl für Wissenschaftler, die ihre Forschungsergebnisse kommunizieren und einer größeren Zielgruppe erreichbar machen möchten, als auch für Schriftsteller, die ihre Werke mit wissenschaftlichen Fakten ausschmücken möchten, von Nutzen sein. Da bisher keine ähnliche Untersuchung des Romans existiert, soll neben dem Primärwerk Sekundärliteratur bezüglich des Genres Science Fiction, der Unterscheidung von Fiktionalität und Faktualität und der Vermittlung von Wissen konsultiert werden.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://books.google.com/books/content?id=Vx8sDwAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=Vx8sDwAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=Vx8sDwAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Science Fiction"
+      ]
+    },
+    {
+      "title": "A Detective's History of Psychology",
+      "author": "Diane Mello-Goldner",
+      "description": "Are you captivated by detective fiction and mystery stories? Do you enjoy solving puzzles or explaining other people's behavior? Have you ever thought Miss Marple would make a good therapist or Sherlock Holmes an excellent researcher? If so, you probably have already seen the connection between detective fiction and the field of psychology. This book introduces key concepts and theories of psychology through the lens of mystery fiction. Designed for curious readers of all backgrounds, it explores the crossroads of detective fiction and psychology. Thought-provoking activities and questions enhance readers' inquisitiveness, deductive reasoning, critical thinking, and psychological insights.",
+      "copies": 8,
+      "copiesAvailable": 8,
+      "img": "https://books.google.com/books/content?id=svYYEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=svYYEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=svYYEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Detective"
+      ]
+    },
+    {
+      "title": "Silent Mystery and Detective Movies",
+      "author": "Ken Wlaschin",
+      "description": "The silent film era was known in part for its cliffhanger serials and air of suspense that kept audiences returning to theaters week after week. Icons such as Douglas Fairbanks, Laurel and Hardy, Lon Chaney and Harry Houdini were among those who graced the dark and shadowy screen. This reference guide to silent films with mystery and detective content lists more than 1,500 titles in one of entertainment's most popular and enduring genres. While most of the films examined are from North America, mystery films from around the world are included.",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=oJYZDgAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=oJYZDgAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=oJYZDgAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Detective"
+      ]
+    },
+    {
+      "title": "Vin Stone - The Detective's Car",
+      "author": "Jim Bowering",
+      "description": "Vin Stone is just an ordinary accountant. He's self-employed and he usually visits his clients on foot. He likes to walk and he's good at it. He enjoys a good cup of coffee and he likes to go to his local minor league baseball team's games. He might be ordinary, but the people he knows aren't. He might like to lead an ordinary life, but life has other ideas. That's why he doesn't think it's unusual to find his detective friend's car parked outside his townhouse when he walks out to visit a client. Nor when it talks to him. That's just the way it is when you're Vin Stone, freelance accountant. No artificial intelligence was used in the creation of this book - rjb",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=7MUzEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=7MUzEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=7MUzEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "Detective"
+      ]
+    },
+    {
+      "title": "Routledge Handbook of Historical International Relations",
+      "author": "Benjamin de Carvalho",
+      "description": "This handbook presents a comprehensive, concise and accessible overview of the field of Historical International Relations (HIR). It summarizes and synthesizes existing contributions to the field while presenting central themes, approaches and methodologies that have driven the development of HIR, providing the reader with a sense of the diversity and research dynamics that are at the heart of this field of study. The wide range of topics covered are grouped under the following headings: Traditions: Demonstrates the wide variety of approaches to HIR. Thinking International Relations Historically: Different ways of thinking IR historically share some common concerns and areas for further investigation. Actors, Processes and Institutions: Explores the processes, actors, practices, and institutions that constitute the core objects of study of many HIR scholars. Situating Historical International Relations: Critically reflects about the situatedness of our objects of study. Approaches: Examines how HIR scholars conduct and reflect about their research, often in dialogue with a variety of perspectives from cognate disciplines. Summarizing key contributions and trends while also sketching out challenges for future inquiry, this is an invaluable resource for students, academics and researchers from a range of disciplines, particularly International Relations, global history, political science, history, sociology, anthropology, peace studies, diplomatic studies, security studies, international political thought, political geography, international law.",
+      "copies": 2,
+      "copiesAvailable": 2,
+      "img": "https://books.google.com/books/content?id=b2jwEAAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=b2jwEAAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=b2jwEAAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "History"
+      ]
+    },
+    {
+      "title": "The Nostradamus Enigma: History's Most Famous Seer",
+      "author": "Anonymous",
+      "description": "The Nostradamus Enigma: History's Most Famous Seer The Nostradamus Enigma explores the life, prophecies, and enduring legacy of one of history's most renowned seers. The book delves into Nostradamus' early years, education, travels, and mystical experiences. It offers an in-depth analysis of his cryptic quatrains, deciphering his prophecies and highlighting notable fulfillments. The enigma of Nostradamus' methods is explored, examining his use of astrology, alchemy, and hidden codes. The book also explores Nostradamus' influence on world events, his impact on modern political and cultural movements, and controversies surrounding his predictions. It examines Nostradamus' ongoing influence in popular culture, prophecy studies, and media portrayals. The enduring allure of Nostradamus and his predictions in the modern era is discussed, as well as his relevance to contemporary global developments. The book delves into the enduring controversies surrounding his works, challenges to his legitimacy, and the ongoing search for truth behind his enigmatic persona. Overall, The Nostradamus Enigma is a captivating examination of Nostradamus' life, prophecies, and the lasting impact of his mystique.",
+      "copies": 4,
+      "copiesAvailable": 4,
+      "img": "https://books.google.com/books/content?id=RIwHEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=RIwHEQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=RIwHEQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "History"
+      ]
+    },
+    {
+      "title": "A Reception History and Impact History of the Swastika Since the 19th Century",
+      "author": "Vera Ande",
+      "description": "Essay from the year 2015 in the subject Cultural Studies - European Studies, grade: 8.5, Tilburg University (Liberal Arts and Sciences), course: The Impact of Colonialism on 19th-century European Culture, language: English, abstract: The colonialism of the 19th century has not only been the consequence and reason for the rapid industrialization, urbanization, socio-political and cultural changes, but also invoked a change in a way people would perceive the world around them. In other words, it is important to discuss how reception history entered people’s lives: its notion is important in itself not only as a concept, but “as a method to investigate the dynamics of what is being ‘read’ in selected products from another culture.” The paper will investigate the history of the swastika since its European discovery in the 19th century, how it was perceived then and now and what impact it had on the European society.",
+      "copies": 5,
+      "copiesAvailable": 5,
+      "img": "https://books.google.com/books/content?id=PfSjDQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+      "imagePublicId": null,
+      "dataSource": "GOOGLE",
+      "bookUrl": "https://play.google.com/books/reader?id=PfSjDQAAQBAJ",
+      "previewUrl": "https://play.google.com/books/reader?id=PfSjDQAAQBAJ",
+      "pdfPublicId": null,
+      "categories": [
+        "History"
+      ]
+    }
+  ]
+}

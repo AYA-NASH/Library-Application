@@ -10,7 +10,8 @@ services:
       MYSQL_ROOT_PASSWORD: rootpassword
     ports:
       - "3306:3306"
-
+    volumes:
+      - mysql-data:/var/lib/mysql
     healthcheck:
       test: [ "CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpassword" ]
       interval: 5s
@@ -21,9 +22,11 @@ services:
       - library-net
 
   backend:
-    build: ./spring-boot-library
+    build:
+      context: ./spring-boot-library
     env_file:
-      - ./spring-boot-library/.env
+      - path: ./spring-boot-library/.env
+        required: false
     container_name: spring-boot-library
     restart: on-failure
     environment:
@@ -38,19 +41,24 @@ services:
       - library-net
 
   frontend:
-      build:
-        context: ./frontend
-      container_name: library-frontend
-      restart: on-failure
-      ports:
-        - "3000:80"
-      environment:
-        - BACKEND_URL=http://spring-boot-library:8080
-        - BACKEND_HOST=spring-boot-library
-      depends_on:
-        - backend
-      networks:
-        - library-net
+    build:
+      context: ./frontend
+      args:
+        - VITE_API_BASE_URL=/api
+    container_name: library-frontend
+    restart: on-failure
+    ports:
+      - "3000:80"
+    environment:
+      - BACKEND_URL=http://spring-boot-library:8080
+      - BACKEND_HOST=spring-boot-library
+    depends_on:
+      - backend
+    networks:
+      - library-net
+
+volumes:
+  mysql-data:
 
 networks:
   library-net:      

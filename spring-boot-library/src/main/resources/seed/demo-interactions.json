@@ -1,0 +1,1402 @@
+{
+  "generatedAt": "2026-11-03T11:54:42.263Z",
+  "credentialsGuide": {
+    "admin": {
+      "email": "admin@example.com",
+      "password": "admin123"
+    },
+    "primaryPatron": {
+      "email": "alex@demo.com",
+      "password": "Password123!"
+    },
+    "overduePatron": {
+      "email": "sarah@demo.com",
+      "password": "Password123!"
+    }
+  },
+  "summary": {
+    "totalUsers": 12,
+    "totalReviews": 208,
+    "totalMessages": 6
+  },
+  "users": [
+    {
+      "username": "App Admin",
+      "email": "admin@example.com",
+      "password": "$2b$12$qXBP/z.nc8MsL64gz3Zg0ugOPu0bmSkjdxGSzyfemAAfHUV4/4PiC",
+      "role": "ADMIN",
+      "type": "ADMIN"
+    },
+    {
+      "username": "Alex Morgan",
+      "email": "alex@demo.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "PRIMARY_PATRON"
+    },
+    {
+      "username": "Sarah Jenkins",
+      "email": "sarah@demo.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "OVERDUE_PATRON"
+    },
+    {
+      "username": "Nikita Crist",
+      "email": "nikita_crist@gmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Rickie Deckow",
+      "email": "rickie_deckow43@gmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Edison Schaden",
+      "email": "edison_schaden59@gmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Art Schowalter-Haag",
+      "email": "art_schowalter-haag44@gmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Susan Hahn",
+      "email": "susan_hahn@hotmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Schuyler Bogisich",
+      "email": "schuyler.bogisich32@gmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Freeda Connelly",
+      "email": "freeda.connelly@yahoo.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Raegan Russel",
+      "email": "raegan.russel@gmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    },
+    {
+      "username": "Arnulfo Renner",
+      "email": "arnulfo_renner47@hotmail.com",
+      "password": "$2b$12$3BxPVLXyjGnXHgdoKGhiKu8rxbTx1smZRJC/Bz6vHK26RoM6rgzP.",
+      "role": "USER",
+      "type": "BACKGROUND_PATRON"
+    }
+  ],
+  "reviews": [
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Eloquent Java Script, 2nd Ed.",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Eloquent Java Script, 2nd Ed.",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Eloquent Java Script, 2nd Ed.",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Eloquent Java Script, 2nd Ed.. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Eloquent Java Script, 2nd Ed.",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Java Notes for Professionals",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading Java Notes for Professionals. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Java Notes for Professionals",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Java Notes for Professionals",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading Java Notes for Professionals. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Java Notes for Professionals",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading Java Notes for Professionals. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Programming : introduction to programming using Java",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Programming : introduction to programming using Java",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "TypeScript Deep Dive",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "TypeScript Deep Dive",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading TypeScript Deep Dive. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "JavaScript Notes for Professionals",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading JavaScript Notes for Profes.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "JavaScript Notes for Professionals",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "JavaScript Notes for Professionals",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on JavaScript Notes for Profes.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "JavaScript Notes for Professionals",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on JavaScript Notes for Profes.... The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Learn Programming: Your Guided Tour Through the Programming Jungle",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Learn Programming: Your Guided Tour Through the Programming Jungle",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Learn Programming: Your Gui.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Functional Programming In Python",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Functional Programming In Python",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Functional Programming In P.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Functional Programming In Python",
+      "rating": 3,
+      "reviewDescription": "Covers the core fundamentals well. Clear diagrams and code samples, but pacing slows down in the middle chapters."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Functional Programming In Python",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading Functional Programming In P.... Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Python Notes for Professionals",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Python Notes for Professionals",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Intermediate Python",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Intermediate Python. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Intermediate Python",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Intermediate Python",
+      "rating": 3.5,
+      "reviewDescription": "Found Intermediate Python somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Intermediate Python",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Docker Jumpstart",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Docker Jumpstart. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Docker Jumpstart",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "The Dark mAtteR iNvestigator (DARN) tool: getting to know the known unknowns in COI amplicon data",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on The Dark mAtteR iNvestigato.... The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "The Dark mAtteR iNvestigator (DARN) tool: getting to know the known unknowns in COI amplicon data",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on The Dark mAtteR iNvestigato.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "A study of interior landscape plants for indoor air pollution abatement",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading A study of interior landsca.... The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "A study of interior landscape plants for indoor air pollution abatement",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "A study of interior landscape plants for indoor air pollution abatement",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "A study of interior landscape plants for indoor air pollution abatement",
+      "rating": 3,
+      "reviewDescription": "A decent introduction with good foundational material. Good for newcomers, though experienced developers might want more advanced examples."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+      "rating": 3.5,
+      "reviewDescription": "Found On the Dangers of Stochasti... somewhat difficult to follow. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on On the Dangers of Stochasti.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Machine learning of fault characteristics from rocket engine simulation data",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Machine learning of fault characteristics from rocket engine simulation data",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Machine learning of fault characteristics from rocket engine simulation data",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Machine learning of fault characteristics from rocket engine simulation data",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Machine learning of fault c.... Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "A Natural Language Interface to Databases",
+      "rating": 4,
+      "reviewDescription": "An exceptional read on A Natural Language Interfac.... The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "A Natural Language Interface to Databases",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading A Natural Language Interfac.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "SYSTEM FOR AGRICULTURE RECOMMENDATION USING DATA MINING",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "SYSTEM FOR AGRICULTURE RECOMMENDATION USING DATA MINING",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "XNXNXNXN Cube Algorithms PDF Free Download",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on XNXNXNXN Cube Algorithms PD.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "XNXNXNXN Cube Algorithms PDF Free Download",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "XNXNXNXN Cube Algorithms PDF Free Download",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "XNXNXNXN Cube Algorithms PDF Free Download",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Matters Computational: Ideas, Algorithms, Source Code",
+      "rating": 3.5,
+      "reviewDescription": "Found Matters Computational: Idea... somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Matters Computational: Ideas, Algorithms, Source Code",
+      "rating": 3,
+      "reviewDescription": "Covers the core fundamentals well. Good for newcomers, though experienced developers might want more advanced examples."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Matters Computational: Ideas, Algorithms, Source Code",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading Matters Computational: Idea.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Hacking Secret Ciphers With Python",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Hacking Secret Ciphers With Python",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Hacking Secret Ciphers With Python",
+      "rating": 3.5,
+      "reviewDescription": "Found Hacking Secret Ciphers With... somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Miguel Serrano: Collected Works (English)",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Miguel Serrano: Collected W.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Miguel Serrano: Collected Works (English)",
+      "rating": 3,
+      "reviewDescription": "Covers the core fundamentals well. Good for newcomers, though experienced developers might want more advanced examples."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Miguel Serrano: Collected Works (English)",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Target of Desire: Episode 1",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Target of Desire: Episode 1",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Target of Desire: Episode 1",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Blindsight",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Blindsight",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Brian David Hill v. United States of America (1:13-cr-435-1)(1:17-cv-1036)",
+      "rating": 4,
+      "reviewDescription": "An exceptional read on Brian David Hill v. United .... The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Brian David Hill v. United States of America (1:13-cr-435-1)(1:17-cv-1036)",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Brian David Hill v. United States of America (1:13-cr-435-1)(1:17-cv-1036)",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Brian David Hill v. United .... The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "United States of America v. Brian David Hill (1:13-cr-435-1)",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "United States of America v. Brian David Hill (1:13-cr-435-1)",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Documents on Diplomacy: Primary Source Documents and Lessons from the World of Foreign Affairs",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Documents on Diplomacy: Primary Source Documents and Lessons from the World of Foreign Affairs",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Documents on Diplomacy: Pri.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Attakapas Gazette 1966-1994",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Attakapas Gazette 1966-1994",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading Attakapas Gazette 1966-1994. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "The Political Economy of Java's Northeast Coast, c. 1740-1800",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "The Political Economy of Java's Northeast Coast, c. 1740-1800",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "The Political Economy of Java's Northeast Coast, c. 1740-1800",
+      "rating": 3,
+      "reviewDescription": "Covers the core fundamentals well. Clear diagrams and code samples, but pacing slows down in the middle chapters."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Information Technology Applications in Industry II",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Information Technology Appl.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Information Technology Applications in Industry II",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Oracle PL/SQL Programming",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading Oracle PL/SQL Programming. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Oracle PL/SQL Programming",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Oracle PL/SQL Programming",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "程序员修炼之道：程序设计入门30讲",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading 程序员修炼之道：程序设计入门30讲. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "程序员修炼之道：程序设计入门30讲",
+      "rating": 3.5,
+      "reviewDescription": "Found 程序员修炼之道：程序设计入门30讲 somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Handbook of Subsistence Stores, 1900",
+      "rating": 3,
+      "reviewDescription": "A decent introduction with good foundational material. Good for newcomers, though experienced developers might want more advanced examples."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Handbook of Subsistence Stores, 1900",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Handbook of Subsistence Stores, 1900",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "JavaScript__/",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading JavaScript__/. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "JavaScript__/",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Ajax Bible",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Ajax Bible",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Ajax Bible",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Ajax Bible",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Ajax : A Beginner's Guide",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Ajax : A Beginner's Guide. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Ajax : A Beginner's Guide",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading Ajax : A Beginner's Guide. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Ajax : A Beginner's Guide",
+      "rating": 3.5,
+      "reviewDescription": "Found Ajax : A Beginner's Guide somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Ajax : A Beginner's Guide",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading Ajax : A Beginner's Guide. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Professional Visual Basic 2015",
+      "rating": 3,
+      "reviewDescription": "Solid overview in Professional Visual Basic 2015. Good for newcomers, though experienced developers might want more advanced examples."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Professional Visual Basic 2015",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Facelets",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Facelets",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Facelets. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Monty Python's Flying Circus",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Monty Python's Flying Circus",
+      "rating": 4,
+      "reviewDescription": "An exceptional read on Monty Python's Flying Circus. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Monty Python's Flying Circus",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Monty Python's Flying Circus. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Monty Python's Flying Circus",
+      "rating": 3.5,
+      "reviewDescription": "Found Monty Python's Flying Circus somewhat difficult to follow. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework",
+      "rating": 3.5,
+      "reviewDescription": "Found Unplugging Flask for Crafti... somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Unplugging Flask for Crafting Web Apps with Python’s Cleanest Framework",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "A Book about the Film Monty Python's The Meaning of Life",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on A Book about the Film Monty.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "A Book about the Film Monty Python's The Meaning of Life",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading A Book about the Film Monty.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "A Book about the Film Monty Python's The Meaning of Life",
+      "rating": 3,
+      "reviewDescription": "A decent introduction with good foundational material. Some chapters feel slightly dated, but the fundamental concepts still hold up."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "A Book about the Film Monty Python's Life of Brian",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "A Book about the Film Monty Python's Life of Brian",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "深度学习入门：基于PyTorch和TensorFlow的理论与实现",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "深度学习入门：基于PyTorch和TensorFlow的理论与实现",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "深度学习入门：基于PyTorch和TensorFlow的理论与实现",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on 深度学习入门：基于PyTorch和TensorFlow.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Machine Learning Theory and Applications",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Machine Learning Theory and Applications",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "도커, 컨테이너 빌드업!",
+      "rating": 3.5,
+      "reviewDescription": "Found 도커, 컨테이너 빌드업! somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "도커, 컨테이너 빌드업!",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "도커, 컨테이너 빌드업!",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "도커, 컨테이너 빌드업!",
+      "rating": 3.5,
+      "reviewDescription": "Found 도커, 컨테이너 빌드업! somewhat difficult to follow. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Modern API Development with Spring 6 and Spring Boot 3",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Modern API Development with.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Modern API Development with Spring 6 and Spring Boot 3",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "그림으로 배우는 도커",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "그림으로 배우는 도커",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "그림으로 배우는 도커",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "How Machine Learning is Innovating Today's World",
+      "rating": 3,
+      "reviewDescription": "A decent introduction with good foundational material. Good for newcomers, though experienced developers might want more advanced examples."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "How Machine Learning is Innovating Today's World",
+      "rating": 4,
+      "reviewDescription": "An exceptional read on How Machine Learning is Inn.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "How Machine Learning is Innovating Today's World",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading How Machine Learning is Inn.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Artificial Intelligence and Machine Learning Techniques for Civil Engineering",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Artificial Intelligence and.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Artificial Intelligence and Machine Learning Techniques for Civil Engineering",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Artificial Intelligence and Machine Learning Techniques for Civil Engineering",
+      "rating": 3,
+      "reviewDescription": "Solid overview in Artificial Intelligence and.... Good for newcomers, though experienced developers might want more advanced examples."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Research Anthology on Machine Learning Techniques, Methods, and Applications",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Research Anthology on Machi.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Research Anthology on Machine Learning Techniques, Methods, and Applications",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Research Anthology on Machine Learning Techniques, Methods, and Applications",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Research Anthology on Machi.... The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Research Anthology on Machine Learning Techniques, Methods, and Applications",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Practical Automated Machine Learning on Azure",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Practical Automated Machine Learning on Azure",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Machine Learning Asset Valuation",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Machine Learning Asset Valuation",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Machine Learning Asset Valuation",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Machine Learning Asset Valuation",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Databases A Beginner's Guide",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Databases A Beginner's Guide",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Encyclopedia of Database Technologies and Applications",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading Encyclopedia of Database Te.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Encyclopedia of Database Technologies and Applications",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Encyclopedia of Database Te.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Encyclopedia of Database Technologies and Applications",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Encyclopedia of Database Te.... Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Encyclopedia of Database Technologies and Applications",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Database Management System",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading Database Management System. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Database Management System",
+      "rating": 3,
+      "reviewDescription": "Solid overview in Database Management System. Clear diagrams and code samples, but pacing slows down in the middle chapters."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Database Management System",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Database Management System",
+      "rating": 4,
+      "reviewDescription": "An exceptional read on Database Management System. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "MCSE SQL Server 2000 Database Design and Implementation",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "MCSE SQL Server 2000 Database Design and Implementation",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on MCSE SQL Server 2000 Databa.... The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "MCSE SQL Server 2000 Database Design and Implementation",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading MCSE SQL Server 2000 Databa.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "A Guide to Algorithm Design",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading A Guide to Algorithm Design. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "A Guide to Algorithm Design",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on A Guide to Algorithm Design. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "A Guide to Algorithm Design",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "A Guide to Algorithm Design",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on A Guide to Algorithm Design. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Algorithm Design",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Algorithm Design",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Algorithm Design",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Algorithm Design. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Algorithm Design",
+      "rating": 3.5,
+      "reviewDescription": "Found Algorithm Design somewhat difficult to follow. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Configurable Intelligent Optimization Algorithm",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Configurable Intelligent Optimization Algorithm",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading Configurable Intelligent Op.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Configurable Intelligent Optimization Algorithm",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading Configurable Intelligent Op.... The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Algorithmic Intimacy",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Algorithmic Intimacy",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Algorithmic Intimacy",
+      "rating": 3.5,
+      "reviewDescription": "Found Algorithmic Intimacy somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Algorithmic Intimacy",
+      "rating": 3,
+      "reviewDescription": "Solid overview in Algorithmic Intimacy. Clear diagrams and code samples, but pacing slows down in the middle chapters."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Cryptography InfoSec Pro Guide",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading Cryptography InfoSec Pro Guide. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Cryptography InfoSec Pro Guide",
+      "rating": 3,
+      "reviewDescription": "A decent introduction with good foundational material. Some chapters feel slightly dated, but the fundamental concepts still hold up."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "Cryptography InfoSec Pro Guide",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Cryptography InfoSec Pro Guide. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Elliptic Curve Cryptography for Developers",
+      "rating": 3.5,
+      "reviewDescription": "A bit repetitive and dry in its delivery. The explanations felt rushed and the code samples required extra research."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Elliptic Curve Cryptography for Developers",
+      "rating": 3.5,
+      "reviewDescription": "Found Elliptic Curve Cryptography... somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Elliptic Curve Cryptography for Developers",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Elliptic Curve Cryptography.... The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Elliptic Curve Cryptography for Developers",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Elliptic Curve Cryptography.... The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Musical Cryptography. Empirical Analysis of Algorithms",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading Musical Cryptography. Empir.... Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "arnulfo_renner47@hotmail.com",
+      "bookTitle": "Musical Cryptography. Empirical Analysis of Algorithms",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading Musical Cryptography. Empir.... Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Die Darstellung zukünftiger Gesellschaften in der Science-Fiction-Literatur in H.G. Wells \"Die Zeitmaschine\"",
+      "rating": 4.5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Die Darstellung zukünftiger Gesellschaften in der Science-Fiction-Literatur in H.G. Wells \"Die Zeitmaschine\"",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "Die Darstellung zukünftiger Gesellschaften in der Science-Fiction-Literatur in H.G. Wells \"Die Zeitmaschine\"",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Die Darstellung zukünftiger Gesellschaften in der Science-Fiction-Literatur in H.G. Wells \"Die Zeitmaschine\"",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Das Star Trek Fandom",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Das Star Trek Fandom",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Das Star Trek Fandom",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading Das Star Trek Fandom. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Das Star Trek Fandom",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Das Star Trek Fandom. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "Formen und Funktion der Wissensvermittlung in \"Der Schwarm\" von Frank Schätzing",
+      "rating": 4.5,
+      "reviewDescription": "Really enjoyed reading Formen und Funktion der Wis.... The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "Formen und Funktion der Wissensvermittlung in \"Der Schwarm\" von Frank Schätzing",
+      "rating": 4,
+      "reviewDescription": "Highly recommended for software engineers. Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "schuyler.bogisich32@gmail.com",
+      "bookTitle": "A Detective's History of Psychology",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading A Detective's History of Ps.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "A Detective's History of Psychology",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "bookTitle": "A Detective's History of Psychology",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "A Detective's History of Psychology",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on A Detective's History of Ps.... Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Silent Mystery and Detective Movies",
+      "rating": 3,
+      "reviewDescription": "A decent introduction with good foundational material. Clear diagrams and code samples, but pacing slows down in the middle chapters."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Silent Mystery and Detective Movies",
+      "rating": 3.5,
+      "reviewDescription": "Found Silent Mystery and Detectiv... somewhat difficult to follow. Could use more real-world examples rather than high-level theoretical overviews."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Silent Mystery and Detective Movies",
+      "rating": 4,
+      "reviewDescription": "Really enjoyed reading Silent Mystery and Detectiv.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "Vin Stone - The Detective's Car",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "bookTitle": "Vin Stone - The Detective's Car",
+      "rating": 5,
+      "reviewDescription": "An exceptional read on Vin Stone - The Detective's.... The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "Vin Stone - The Detective's Car",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on Vin Stone - The Detective's.... The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "raegan.russel@gmail.com",
+      "bookTitle": "Routledge Handbook of Historical International Relations",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "Routledge Handbook of Historical International Relations",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "Routledge Handbook of Historical International Relations",
+      "rating": 5,
+      "reviewDescription": "Really enjoyed reading Routledge Handbook of Histo.... The concepts are explained clearly and the practical examples make modern practices easy to follow. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "alex@demo.com",
+      "bookTitle": "The Nostradamus Enigma: History's Most Famous Seer",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "bookTitle": "The Nostradamus Enigma: History's Most Famous Seer",
+      "rating": 5,
+      "reviewDescription": "A thoroughly comprehensive book. Clear explanations, well-structured chapters, and practical takeaways throughout. Essential reading for anyone looking to build high-quality software."
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "bookTitle": "A Reception History and Impact History of the Swastika Since the 19th Century",
+      "rating": 4.5,
+      "reviewDescription": "An exceptional read on A Reception History and Imp.... Clear explanations, well-structured chapters, and practical takeaways throughout. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "freeda.connelly@yahoo.com",
+      "bookTitle": "A Reception History and Impact History of the Swastika Since the 19th Century",
+      "rating": 4.5,
+      "reviewDescription": "Highly recommended for software engineers. The author provides deep insights that are directly applicable to production systems. Deserves a spot on every developer's bookshelf."
+    },
+    {
+      "userEmail": "susan_hahn@hotmail.com",
+      "bookTitle": "A Reception History and Impact History of the Swastika Since the 19th Century",
+      "rating": 5,
+      "reviewDescription": "Highly recommended for software engineers. The concepts are explained clearly and the practical examples make modern practices easy to follow. Looking forward to revisiting several chapters soon."
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "bookTitle": "A Reception History and Impact History of the Swastika Since the 19th Century",
+      "rating": 4,
+      "reviewDescription": "A thoroughly comprehensive book. The concepts are explained clearly and the practical examples make modern practices easy to follow. Essential reading for anyone looking to build high-quality software."
+    }
+  ],
+  "messages": [
+    {
+      "userEmail": "alex@demo.com",
+      "title": "Extending borrowing period for technical books",
+      "question": "Hello, could we get an extra week on technical reference books during exam preparation periods?",
+      "response": "Hello! We have added an automatic 7-day renewal option directly from your shelf for all active loans.",
+      "closed": true
+    },
+    {
+      "userEmail": "sarah@demo.com",
+      "title": "Book recommendation: Kubernetes in Action",
+      "question": "Could the library consider stocking Kubernetes in Action 2nd Edition?",
+      "response": "Thanks for the suggestion! We have ordered digital copies and they will appear in the catalog shortly.",
+      "closed": true
+    },
+    {
+      "userEmail": "nikita_crist@gmail.com",
+      "title": "Late fee inquiry",
+      "question": "I returned my overdue book yesterday. How long before the system clears my account hold?",
+      "response": "Payments are processed instantly through Stripe, and account status unlocks automatically.",
+      "closed": true
+    },
+    {
+      "userEmail": "rickie_deckow43@gmail.com",
+      "title": "Internal PDF reader bookmark feature",
+      "question": "Does the PDF reader automatically remember where I left off across devices?",
+      "response": "Yes! Your reading progress is synchronized with your patron profile across all sessions.",
+      "closed": true
+    },
+    {
+      "userEmail": "edison_schaden59@gmail.com",
+      "title": "Search filter suggestions",
+      "question": "Would it be possible to filter books by available copies only?",
+      "response": null,
+      "closed": false
+    },
+    {
+      "userEmail": "art_schowalter-haag44@gmail.com",
+      "title": "Offline download request",
+      "question": "Are internal books available for offline reading via mobile devices?",
+      "response": null,
+      "closed": false
+    }
+  ]
+}
