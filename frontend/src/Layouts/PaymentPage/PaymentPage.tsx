@@ -41,6 +41,7 @@ export const PaymentPage = () => {
     const {
         data: feeData,
         isLoading: loadingFees,
+        isFetching: fetchingFees,
         error: feeError,
         refetch,
     } = useFetchFees();
@@ -95,7 +96,7 @@ export const PaymentPage = () => {
 
     if (!hasStripe) return <StripeNotConfigured />;
 
-    if (loadingFees) {
+    if (loadingFees || (fetchingFees && fees === 0)) {
         return (
             <SpinnerLoading message="Checking for outstanding fees..." />
         );

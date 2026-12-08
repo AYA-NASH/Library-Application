@@ -121,7 +121,7 @@ public class SecurityConfig {
                 List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")
         );
         corsConfiguration.setAllowedHeaders(
-                List.of("Authorization", "Content-Type", "X-XSRF-TOKEN")
+                List.of("Authorization", "Content-Type", "X-XSRF-TOKEN", "Idempotency-Key")
         );
         corsConfiguration.setAllowCredentials(true);
 

@@ -45,7 +45,6 @@ public class UserService {
 
     @Value("${google.client.id:}")
     private String clientId;
-    private boolean isNewUser = true;
 
     public Long getUserIdByEmail(String email) {
         AppUser user = userRepo.findByEmail(email);

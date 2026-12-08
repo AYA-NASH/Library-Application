@@ -1,10 +1,17 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query"
 import { paymentService } from "../../services/paymentService"
+import { useAuthStore } from "../../../store/useAuthStore"
 
 export const useFetchFees = () => {
+    const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
+    const userEmail = useAuthStore((s) => s.user?.email);
+
     return useQuery({
         queryFn: () => paymentService.fetchFees(),
-        queryKey: ["user-late-fees"]
+        queryKey: ["user-late-fees", userEmail],
+        enabled: isAuthenticated,
+        staleTime: 0,
+        refetchOnMount: "always",
     });
 };
 

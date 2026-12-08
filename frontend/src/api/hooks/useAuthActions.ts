@@ -23,6 +23,7 @@ export const useAuthActions = () => {
     const loginMutation = useMutation({
         mutationFn: authService.login,
         onSuccess: (data: LoginResponse) => {
+            queryClient.clear();
             setAuth(data.token);
             toast.success(`Welcome back, ${data.user.email}!`);
             navigate(from, { replace: true });
@@ -40,6 +41,7 @@ export const useAuthActions = () => {
     const googleLoginMutation = useMutation({
         mutationFn: authService.loginWithGoogle,
         onSuccess: (data) => {
+            queryClient.clear();
             setAuth(data.token);
             toast.success(`Welcome back, ${data.user.email}!`);
             navigate(from, { replace: true });

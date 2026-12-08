@@ -3,6 +3,7 @@ import { registerProactiveRefresh, useAuthStore } from "../store/useAuthStore";
 import { toast } from "sonner";
 import { router } from "@/Routes";
 import { queryClient } from "./queryClient";
+import { authService } from "./services/auth";
 
 interface RetryableRequestConfig extends InternalAxiosRequestConfig {
     _retry?: boolean;
@@ -13,7 +14,7 @@ const apiClient = axios.create({
     withCredentials: true,
 });
 
-let refreshPromise: Promise<String | null> | null = null;
+let refreshPromise: Promise<string | null> | null = null;
 
 export async function refreshSession(): Promise<String | null> {
     if (refreshPromise) {
@@ -22,16 +23,9 @@ export async function refreshSession(): Promise<String | null> {
 
     refreshPromise = (async () => {
         try {
-            const csrfRes = await apiClient.get<{ token: string }>("/csrf");
-            const csrfToken = csrfRes.data.token;
-
             // Exchange HttpOnly refresh_token cookie for a new access token
-            const response = await apiClient.post<{ token: string }>(
-                "/refresh",
-                {},
-                { headers: { "X-XSRF-TOKEN": csrfToken } }
-            );
-            const newToken = response.data.token;
+            const response = await authService.refresh();
+            const newToken = response.token;
             useAuthStore.getState().setAuth(newToken);
             return newToken;
         } catch {

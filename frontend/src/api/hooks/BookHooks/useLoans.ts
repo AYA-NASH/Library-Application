@@ -39,6 +39,10 @@ export const useCheckout = () => {
             queryClient.invalidateQueries({ queryKey: ["user-current-loans-count"] });
             queryClient.invalidateQueries({ queryKey: ["is-checked-out", bookId] });
             queryClient.invalidateQueries({ queryKey: ["book", bookId] });
+            queryClient.invalidateQueries({ queryKey: ["user-late-fees"] });
+        },
+        onError: () => {
+            queryClient.invalidateQueries({ queryKey: ["user-late-fees"] });
         }
     });
 };
@@ -52,6 +56,8 @@ export const useReturnBook = () => {
             queryClient.invalidateQueries({ queryKey: ["user-current-loans-count"] });
             queryClient.invalidateQueries({ queryKey: ["is-checked-out", bookId] });
             queryClient.invalidateQueries({ queryKey: ["book", bookId] });
+            queryClient.invalidateQueries({ queryKey: ["user-late-fees"] });
+            queryClient.invalidateQueries({ queryKey: ["outstanding-payments"] });
         }
     });
 };

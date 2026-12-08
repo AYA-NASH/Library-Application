@@ -16,21 +16,23 @@ const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID as string | undef
 const STRIPE_PUBLISHABLE_KEY = import.meta.env.VITE_STRIPE_PUBLISHABLE_KEY as string | undefined;
 const stripePromise = STRIPE_PUBLISHABLE_KEY ? loadStripe(STRIPE_PUBLISHABLE_KEY) : undefined;
 
+const appTree = stripePromise ? (
+    <Elements stripe={stripePromise}>
+        <App />
+    </Elements>
+) : (
+    <App />
+);
+
 createRoot(document.getElementById("root")!).render(
     <QueryClientProvider client={queryClient}>
         <Toaster position="top-center" richColors closeButton />
         {GOOGLE_CLIENT_ID ? (
             <GoogleOAuthProvider clientId={GOOGLE_CLIENT_ID}>
-                {stripePromise ? (
-                    <Elements stripe={stripePromise}>
-                        <App />
-                    </Elements>
-                ) : (
-                    <App />
-                )}
+                {appTree}
             </GoogleOAuthProvider>
         ) : (
-            <App />
+            appTree
         )}
     </QueryClientProvider>
 );

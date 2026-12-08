@@ -10,7 +10,7 @@ import org.mapstruct.Mapping;
 public interface PaymentMapper {
 
     @Mapping(target = "userId", source = "payment.user.id")
-    @Mapping(target = "lateFeesInDollars", expression = "java(payment.getLateFees() / 100.0)")
+    @Mapping(target = "lateFeesInDollars", expression = "java((payment.getLateFees() != null ? payment.getLateFees() : 0L) / 100.0)")
     PaymentDtos.PaymentResponse toResponse(Payment payment);
 
     @Mapping(target = "userId", source = "payment.user.id")

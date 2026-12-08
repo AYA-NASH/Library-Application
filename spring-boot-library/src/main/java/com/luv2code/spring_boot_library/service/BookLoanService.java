@@ -152,9 +152,11 @@ public class BookLoanService {
             throw new DuplicateResourceException("You already have this book checked out.");
 
         paymentRepository.findByUserId(user.getId()).ifPresent(payment -> {
-            if (payment.getLateFees() > 0) {
+            if (payment.getLateFees() != null && payment.getLateFees() > 0) {
                 double dollars = payment.getLateFees() / 100.0;
-                throw new IllegalArgumentException("Outstanding fees: $" + dollars + ". Please pay at the billing section.");
+                throw new IllegalArgumentException(
+                        String.format("Outstanding fees: $%.2f. Please pay at the billing section.", dollars)
+                );
             }
         });
     }

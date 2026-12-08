@@ -40,22 +40,36 @@ public class UserAccountSeeder {
         return map;
     }
 
+    private static final String LEGACY_PLACEHOLDER_HASH =
+            "$2a$10$wK1bA8sO/9X7qBqC8mFfge7V9R9D5e1A3S6W8Y0Z2U4I6O8Q0E2S4";
+
     public void healDemoAccounts() {
-        AppUser admin = userRepository.findByEmail("admin@example.com");
-        if (admin != null) {
-            if (!passwordEncoder.matches("admin123", admin.getPassword())) {
-                admin.setPassword(passwordEncoder.encode("admin123"));
-                userRepository.save(admin);
-                log.info(">> [Account Recovery] Successfully reset admin@example.com password to 'admin123'");
+        Map<String, String> demoPasswords = Map.of(
+                "admin@example.com", "admin123",
+                "alex@demo.com", "Password123!",
+                "sarah@demo.com", "Password123!"
+        );
+
+        demoPasswords.forEach((email, expectedPassword) -> {
+            AppUser user = userRepository.findByEmail(email);
+            if (user != null) {
+                healAccountPassword(user, expectedPassword);
+            }
+        });
+
+        for (AppUser user : userRepository.findAll()) {
+            if (LEGACY_PLACEHOLDER_HASH.equals(user.getPassword())) {
+                String fallback = "admin@example.com".equals(user.getEmail()) ? "admin123" : "Password123!";
+                healAccountPassword(user, fallback);
             }
         }
-        AppUser alex = userRepository.findByEmail("alex@demo.com");
-        if (alex != null) {
-            if (!passwordEncoder.matches("Password123!", alex.getPassword())) {
-                alex.setPassword(passwordEncoder.encode("Password123!"));
-                userRepository.save(alex);
-                log.info(">> [Account Recovery] Successfully reset alex@demo.com password to 'Password123!'");
-            }
+    }
+
+    private void healAccountPassword(AppUser user, String expectedPassword) {
+        if (!passwordEncoder.matches(expectedPassword, user.getPassword())) {
+            user.setPassword(passwordEncoder.encode(expectedPassword));
+            userRepository.save(user);
+            log.info(">> [Account Recovery] Reset password for {}", user.getEmail());
         }
     }
 }
