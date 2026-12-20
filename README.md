@@ -157,19 +157,24 @@ Short walkthroughs showing user and admin flows in action.
 
 Shows how the new users can browse the catalog, view details and reviews, but can't perform any action until they have their accounts, and how they can signup/signin with validated form, or Google Signup/Signin.
 
-https://github.com/user-attachments/assets/GUEST-VIEW-VIDEO-ID
+https://github.com/user-attachments/assets/44cd4ce2-3334-478c-821e-d7a55a65e64c
+
 
 ### 2. Reader Experience
 
 It walks through the reader's journey from signing in and filtering the catalog to interacting with a specific book—paying overdue fees to restore borrowing privileges, leaving ratings and reviews, and reading digital PDFs via an external link or the built-in reader (with saved progress). Readers can also manage loans and checkout history from the Shelf page, and message admins directly through support.
 
-https://github.com/user-attachments/assets/USER-EXPERIENCE-VIDEO-ID
+https://github.com/user-attachments/assets/9494e457-17c8-4f41-accc-0d9e11dd2383
+
 
 ### 3. Admin Dashboard: running the library
 
 It walks through the admin panel, highlighting the **real-time activity feed (SSE)**, **borrowing and genre analytics**, and **inventory alerts**. Admins can also manage **books** (stock, cover images, PDFs) and **categories** with full CRUD operations, and respond to users from the **support queue**.
 
-https://github.com/user-attachments/assets/ADMIN-DASHBOARD-VIDEO-ID
+
+
+https://github.com/user-attachments/assets/3af064fe-ccb1-42e9-b5c6-8bd9ccd2428a
+
 
 ## Future Improvements & Features:
 
