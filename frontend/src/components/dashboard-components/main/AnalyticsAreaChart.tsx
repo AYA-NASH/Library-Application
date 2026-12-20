@@ -20,8 +20,6 @@ import { AreaChart, CartesianGrid, XAxis, Area } from "recharts";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Loader2 } from "lucide-react";
 
-export const description = "An interactive area chart"
-
 const chartConfig = {
     physicalBorrows: {
         label: "Physical Borrows",

@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { SummaryCardItem } from "@/models/dashboard/SummaryCard";
+import { SummaryCardItem } from "@/models/MainDashboard";
 
 type SummaryCardProps = {
     item: SummaryCardItem;

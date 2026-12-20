@@ -3,14 +3,6 @@ import { reviewService } from "../../services/reviewService";
 import { useAuthStore } from "../../../store/useAuthStore";
 import { ReviewRequest } from "../../../models/ReviewModel";
 
-export const useReviews = (bookId: number | string, page: number, size: number) => {
-    return useQuery({
-        queryKey: ["book-reviews", bookId, { page, size }],
-        queryFn: () => reviewService.getBookReviews(bookId, page, size),
-        staleTime: 1000 * 60 * 2,
-    });
-};
-
 export const useInfiniteReviews = (bookId: number | string, size: number = 5) => {
     return useInfiniteQuery({
         // Nested under "book-reviews" so useSubmitReview's prefix invalidation

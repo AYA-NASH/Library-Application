@@ -1,4 +1,4 @@
-import { SummaryCardItem } from "@/models/dashboard/SummaryCard";
+import { SummaryCardItem } from "@/models/MainDashboard";
 import { SummaryCard } from "./SummaryCard";
 import { SummaryGridSkeleton } from "./SummaryGridSkeleton";
 import { QueryErrorAlert } from "@/components/error-handling/QueryErrorAlert";

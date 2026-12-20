@@ -1,5 +1,5 @@
 import { CategorySummaryResponse } from "@/models/CategoryModel";
-import { SummaryCardItem } from "@/models/dashboard/SummaryCard";
+import { SummaryCardItem } from "@/models/MainDashboard";
 import { Folder, Layers, AlertCircle, BookOpen } from "lucide-react";
 
 export function buildCategorySummaryCards(data?: CategorySummaryResponse): SummaryCardItem[] {

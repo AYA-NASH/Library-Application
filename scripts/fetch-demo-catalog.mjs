@@ -21,12 +21,62 @@ const OUTPUT_FILE = path.resolve(
 );
 
 const CATEGORIES = [
-  { name: "Java", targetInternal: 5, targetGoogle: 8 },
-  { name: "JavaScript", targetInternal: 5, targetGoogle: 8 },
-  { name: "DevOps", targetInternal: 4, targetGoogle: 7 },
-  { name: "Data", targetInternal: 4, targetGoogle: 7 },
-  { name: "Python", targetInternal: 4, targetGoogle: 7 },
-  { name: "Design", targetInternal: 4, targetGoogle: 7 },
+  {
+    name: "Java",
+    archiveQuery: '("java programming" OR "spring boot" OR "java notes")',
+    googleQuery: 'subject:computers "java programming" OR "spring boot"',
+    targetInternal: 4,
+    targetGoogle: 6,
+  },
+  {
+    name: "JavaScript & Web",
+    archiveQuery: '("javascript" OR "typescript" OR "node.js") AND ("programming" OR "web")',
+    googleQuery: 'subject:computers "javascript" OR "typescript" OR "react"',
+    targetInternal: 4,
+    targetGoogle: 6,
+  },
+  {
+    name: "Python",
+    archiveQuery: '("python programming" OR "python notes" OR "intermediate python")',
+    googleQuery: 'subject:computers "python programming" -monty',
+    targetInternal: 4,
+    targetGoogle: 6,
+  },
+  {
+    name: "DevOps & Cloud",
+    archiveQuery: '("docker" OR "kubernetes" OR "devops" OR "linux administration")',
+    googleQuery: 'subject:computers "docker" OR "kubernetes" OR "devops" OR "cloud architecture"',
+    targetInternal: 3,
+    targetGoogle: 5,
+  },
+  {
+    name: "Databases",
+    archiveQuery: '("database systems" OR "sql" OR "postgresql" OR "relational database")',
+    googleQuery: 'subject:computers "database systems" OR "sql" OR "data modeling"',
+    targetInternal: 3,
+    targetGoogle: 5,
+  },
+  {
+    name: "Algorithms & Data Structures",
+    archiveQuery: '("algorithms" AND ("data structures" OR "computational" OR "computer science"))',
+    googleQuery: 'subject:computers "algorithm design" OR "data structures"',
+    targetInternal: 3,
+    targetGoogle: 5,
+  },
+  {
+    name: "AI & Machine Learning",
+    archiveQuery: '("machine learning" OR "deep learning" OR "neural networks") AND ("computer" OR "language models")',
+    googleQuery: 'subject:computers "machine learning" OR "deep learning"',
+    targetInternal: 3,
+    targetGoogle: 5,
+  },
+  {
+    name: "Security & Cryptography",
+    archiveQuery: '("cryptography" OR "ciphers" OR "network security" OR "cybersecurity")',
+    googleQuery: 'subject:computers "cryptography" OR "application security"',
+    targetInternal: 3,
+    targetGoogle: 5,
+  },
 ];
 
 function mulberry32(a) {
@@ -54,7 +104,7 @@ async function findPdfForCandidate(candidate) {
 
 async function harvestInternalBooks(cat, cloudinaryCfg, existingTitles) {
   const harvested = [];
-  const archiveCandidates = await candidatesFromArchive(cat.name).catch(() => []);
+  const archiveCandidates = await candidatesFromArchive(cat.archiveQuery || cat.name).catch(() => []);
   const olCandidates = await candidatesFromOpenLibrary(cat.name).catch(() => []);
   const pool = [...archiveCandidates, ...olCandidates];
 
@@ -123,7 +173,7 @@ async function harvestInternalBooks(cat, cloudinaryCfg, existingTitles) {
 }
 
 async function harvestGoogleBooks(cat, apiKey, existingTitles) {
-  const books = await fetchGoogleBooksByCategory(cat.name, 30, apiKey);
+  const books = await fetchGoogleBooksByCategory(cat.name, 30, apiKey, cat.googleQuery);
   const harvested = [];
 
   for (const b of books) {

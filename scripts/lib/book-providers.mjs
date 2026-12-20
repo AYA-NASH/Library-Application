@@ -1,5 +1,17 @@
 const UA = "LibraryDemoCatalogFetcher/2.0 (contact: demo-admin@library.local)";
 const JUNK_TITLE = /^(ebooks?|untitled|books?|notes?|documents?)$/i;
+const OFF_TOPIC_TITLE =
+  /monty python|v\.\s*united states|united states.*v\.|rubik|free download|diplomacy|gazette|northeast coast|subsistence|landscape plants|agriculture|swastika|nostradamus|star trek|zeitmaschine|musical cryptography|intimacy|collected works/i;
+const NON_LATIN_TITLE = /[\u3000-\u9fff\uac00-\ud7af\u0e00-\u0e7f\u0400-\u04ff]/;
+
+export function isRelevantTechnicalTitle(title) {
+  const t = String(title || "").trim();
+  if (t.length < 4) return false;
+  if (JUNK_TITLE.test(t)) return false;
+  if (OFF_TOPIC_TITLE.test(t)) return false;
+  if (NON_LATIN_TITLE.test(t)) return false;
+  return true;
+}
 
 export const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -60,10 +72,11 @@ export async function getBuffer(url) {
   return Buffer.from(await res.arrayBuffer());
 }
 
-export async function fetchGoogleBooksByCategory(category, maxResults = 25, apiKey = "") {
-  let url = `https://www.googleapis.com/books/v1/volumes?q=subject:${encodeURIComponent(
-    category
-  )}&maxResults=${maxResults}&printType=books`;
+export async function fetchGoogleBooksByCategory(category, maxResults = 25, apiKey = "", customQuery = null) {
+  const query = customQuery || `subject:computers "${category}"`;
+  let url = `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(
+    query
+  )}&maxResults=${maxResults}&printType=books&langRestrict=en`;
   if (apiKey) url += `&key=${apiKey}`;
 
   const data = await getJson(url);
@@ -80,6 +93,8 @@ export async function fetchGoogleBooksByCategory(category, maxResults = 25, apiK
       `https://covers.openlibrary.org/b/id/default-M.jpg`;
 
     if (!info.title || !webReader) continue;
+    if (info.language && info.language !== "en") continue;
+    if (!isRelevantTechnicalTitle(info.title)) continue;
 
     results.push({
       title: sanitizeText(info.title, 255),
@@ -97,8 +112,11 @@ export async function fetchGoogleBooksByCategory(category, maxResults = 25, apiK
   return results;
 }
 
-export async function candidatesFromArchive(name) {
-  const q = `(subject:"${name}" OR title:"${name}") AND mediatype:texts AND licenseurl:(*creativecommons*) AND language:eng`;
+export async function candidatesFromArchive(queryOrName) {
+  const subjectClause = queryOrName.includes("OR") || queryOrName.includes("AND")
+    ? `(${queryOrName})`
+    : `(subject:"${queryOrName}" OR title:"${queryOrName}")`;
+  const q = `${subjectClause} AND mediatype:texts AND licenseurl:(*creativecommons*) AND language:eng`;
   const url =
     "https://archive.org/advancedsearch.php?" +
     new URLSearchParams([
@@ -110,7 +128,7 @@ export async function candidatesFromArchive(name) {
     ]);
   const data = await getJson(url);
   return (data.response?.docs || [])
-    .filter((d) => d.title && first(d.creator) && !JUNK_TITLE.test(String(first(d.title)).trim()))
+    .filter((d) => d.title && first(d.creator) && isRelevantTechnicalTitle(first(d.title)))
     .map((d) => ({
       title: String(first(d.title)),
       author: String(first(d.creator)),
@@ -129,7 +147,7 @@ export async function candidatesFromOpenLibrary(name) {
     });
   const data = await getJson(url);
   return (data.docs || [])
-    .filter((d) => d.title && d.author_name?.length && d.ia?.length && !JUNK_TITLE.test(String(d.title).trim()))
+    .filter((d) => d.title && d.author_name?.length && d.ia?.length && isRelevantTechnicalTitle(d.title))
     .map((d) => ({
       title: String(d.title),
       author: String(d.author_name[0]),
